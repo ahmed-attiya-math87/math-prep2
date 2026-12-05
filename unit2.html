@@ -452,6 +452,64 @@
   .toast.show{opacity:1;transform:translate(-50%,0)}
   .toast svg{vertical-align:-2px;margin-inline-end:5px}
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+body{font-family:"IBM Plex Sans Arabic","Noto Kufi Arabic","Segoe UI",Tahoma,system-ui,sans-serif;
+     font-size:15.5px;line-height:1.9;color:#12211F;background:#F5F1E8;letter-spacing:0}
+.app{max-width:700px;background:#F5F1E8;padding-bottom:56px}
+.brand{padding:0;border-bottom:1px solid rgba(15,61,62,.10);border-radius:0;overflow:visible;position:sticky;top:0;z-index:60;width:100vw;margin-inline:calc(50% - 50vw);padding-inline:max(16px,calc(50vw - 350px))}
+.brand::after{display:none}
+.brand-row{padding:13px 0;gap:11px;align-items:center}
+.mark{width:34px;height:34px;border-radius:11px;font-size:17px;border:0}
+.brand-name{font-size:13px;font-weight:600;letter-spacing:.005em}
+.brand-sub{font-size:10px;letter-spacing:.16em;margin-top:2px}
+.brand-strip{margin-top:0;padding:0 0 12px;gap:7px;font-size:11px}
+.brand-strip>span:not(.sep):not(.strip-end){background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);
+     padding:4px 9px;border-radius:999px;line-height:1.4}
+.brand-strip .sep{display:none}
+.brand-strip .live{background:transparent;border:0;padding:0}
+.strip-end{margin-inline-start:auto}
+.card{background:#fff;border:1px solid rgba(15,61,62,.08);border-radius:20px;
+      box-shadow:0 3px 14px rgba(15,61,62,.045);padding:22px 20px;margin-bottom:14px}
+.kicker{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:#155B58;
+        background:#EFF5F3;border:1px solid #DFEAE7;padding:5px 11px;border-radius:999px;margin-bottom:14px}
+h1{font-family:"Playfair Display",Georgia,serif;font-size:30px;font-weight:700;letter-spacing:-.02em;line-height:1.15;margin:0 0 8px}
+h2{font-family:"Playfair Display",Georgia,serif;font-size:21px;font-weight:700;letter-spacing:-.015em;margin:0 0 14px;gap:9px}
+h3{font-size:15.5px;font-weight:700;letter-spacing:-.005em}
+.ar-title{font-size:14px;color:#5F6F6D;margin:0 0 16px}
+.lead{font-size:15.5px;line-height:1.95;color:#2C3A38}
+p{color:#2C3A38}
+b,strong{color:#0F1E1D}
+.chip{font-size:11.5px;font-weight:600;color:#3F5451;background:#F6F8F7;border:1px solid rgba(15,61,62,.09);
+      padding:5px 11px;border-radius:999px}
+.meta-row{gap:6px}
+.note{background:linear-gradient(180deg,#FCF8EF,#F8F2E4);border:1px solid #ECE0C8;border-radius:16px;color:#4A3F2A;font-size:13.5px}
+.tip{color:#8A7A57}
+.muted{color:#5F6F6D}
+.opts{gap:9px}
+.opt{border:1px solid rgba(15,61,62,.10);background:#fff;border-radius:14px;padding:12px 14px;
+     font-size:14px;font-weight:600;color:#22312F;transition:transform .12s,border-color .15s,background .15s,box-shadow .15s}
+.opt:hover{border-color:rgba(15,61,62,.22);box-shadow:0 4px 14px rgba(15,61,62,.07)}
+.reveal-btn{border-radius:999px;padding:9px 16px;font-size:12.5px;border-color:rgba(15,61,62,.16)}
+.cta{border-radius:999px;padding:14px 32px;font-size:15px;letter-spacing:.01em}
+a{color:#155B58}
+footer{background:#071426;color:rgba(255,255,255,.62);margin-top:26px;padding:26px 20px;text-align:center}
+footer .fn{color:#fff;font-weight:600}
+footer .ph{color:#E4CE9B}
+@media(max-width:560px){
+  .app{max-width:none}
+  h1{font-size:26px} h2{font-size:19px}
+  .card{padding:20px 17px;border-radius:18px}
+}
+
+.brand{background:rgba(7,20,38,.96);backdrop-filter:saturate(1.2) blur(12px);color:#fff;border-bottom:1px solid rgba(228,206,155,.25)}
+.mark{background:linear-gradient(160deg,#F2E2B9,#C6A15B);color:#0B1B33}
+.brand-name{color:#fff}
+.brand-sub{color:#E4CE9B}
+.brand-strip{color:rgba(255,255,255,.75)}
+
+</style>
 </head>
 <body>
 <div class="app">
