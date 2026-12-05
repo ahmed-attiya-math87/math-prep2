@@ -1,0 +1,1528 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0F3D3E">
+<title>Unit 1 Numbers and Their Operations — Mathematics with Mr Ahmed Attiya</title>
+<style>
+  :root{
+    --paper:#F5F1E8;
+    --card:#FFFFFF;
+    --ink:#0F1E1D;
+    --muted:#5F6F6D;
+    --line:rgba(15,61,62,.10);
+    --teal:#0F3D3E;
+    --teal-2:#155B58;
+    --teal-3:#0A2B2C;
+    --gold:#C6A15B;
+    --gold-2:#E4CE9B;
+    --gold-soft:#F6EEDC;
+    --ok:#1D7A5C;
+    --ok-soft:#E8F4EE;
+    --bad:#B23A2E;
+    --bad-soft:#FBEDEA;
+    --shadow:0 10px 30px rgba(15,61,62,.08);
+    --shadow-sm:0 4px 14px rgba(15,61,62,.06);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Noto Kufi Arabic","Noto Sans Arabic","Segoe UI",Tahoma,system-ui,-apple-system,sans-serif;
+    font-size:15.5px;
+    line-height:1.95;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  .app{max-width:460px;margin:0 auto;background:var(--paper);min-height:100vh;padding-bottom:40px}
+
+  /* ---------- brand header ---------- */
+  .brand{
+    position:relative;
+    background:
+      radial-gradient(120% 90% at 100% 0%, rgba(198,161,91,.22) 0%, rgba(198,161,91,0) 55%),
+      linear-gradient(160deg,#0A2B2C 0%,#0F3D3E 55%,#14524F 100%);
+    color:#fff;
+    padding:22px 20px 18px;
+    border-bottom:2px solid var(--gold);
+    overflow:hidden;
+  }
+  .brand::after{
+    content:"";position:absolute;inset:0;
+    background-image:radial-gradient(rgba(255,255,255,.055) 1px, transparent 1px);
+    background-size:14px 14px;opacity:.5;pointer-events:none;
+  }
+  .brand-row{display:flex;align-items:center;gap:12px;direction:ltr;position:relative;z-index:1}
+  .mark{
+    flex:0 0 auto;width:44px;height:44px;border-radius:13px;
+    border:1px solid rgba(198,161,91,.65);
+    background:linear-gradient(160deg,rgba(198,161,91,.20),rgba(198,161,91,.04));
+    display:flex;align-items:center;justify-content:center;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:23px;color:var(--gold-2);line-height:1;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.15);
+  }
+  .brand-text{min-width:0}
+  .brand-name{
+    font-size:14.5px;font-weight:700;letter-spacing:.2px;line-height:1.35;
+    color:#FBF7EE;
+  }
+  .brand-sub{
+    margin-top:3px;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;
+    color:var(--gold-2);font-weight:600;direction:ltr;text-align:left;
+  }
+  .brand-strip{
+    position:relative;z-index:1;
+    margin-top:16px;display:flex;align-items:center;gap:9px;flex-wrap:wrap;
+    font-size:11.5px;color:rgba(255,255,255,.78);font-weight:500;
+  }
+  .brand-strip .sep{width:3px;height:3px;border-radius:50%;background:var(--gold);opacity:.9}
+  .brand-strip .strip-end{margin-inline-start:auto;display:inline-flex;align-items:center;gap:8px}
+  .brand-strip .live{
+    display:inline-flex;align-items:center;gap:6px;
+    background:rgba(29,122,92,.28);border:1px solid rgba(120,220,180,.35);
+    color:#CFF3E4;padding:3px 10px;border-radius:999px;font-size:10.5px;font-weight:700;
+  }
+  .brand-strip .live i{width:5px;height:5px;border-radius:50%;background:#5FE0AE;display:block}
+
+  /* ---------- layout ---------- */
+  main{padding:16px 14px 0}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:20px;
+    box-shadow:var(--shadow);padding:20px 18px;margin-bottom:14px;
+  }
+  .kicker{
+    display:inline-flex;align-items:center;gap:7px;
+    font-size:10.5px;font-weight:700;letter-spacing:.6px;
+    color:var(--teal-2);background:#EDF4F2;border:1px solid #DCEAE6;
+    padding:4px 11px;border-radius:999px;margin-bottom:12px;
+  }
+  h1{
+    font-size:21px;line-height:1.4;margin:0 0 6px;font-weight:800;letter-spacing:-.3px;
+    direction:ltr;text-align:right;text-wrap:balance;
+  }
+  .ar-title{margin:0 0 14px;color:var(--muted);font-size:14px;font-weight:500}
+  h2{
+    display:flex;align-items:center;gap:10px;
+    font-size:17.5px;margin:0 0 14px;font-weight:800;letter-spacing:-.1px;
+  }
+  h2::before{
+    content:"";width:4px;height:20px;border-radius:3px;flex:0 0 auto;
+    background:linear-gradient(180deg,var(--gold),#A8823C);
+  }
+  h3{font-size:14.5px;margin:0 0 8px;font-weight:700}
+  p{margin:0 0 12px}
+  .meta-row{display:flex;gap:8px;flex-wrap:wrap}
+  .chip{
+    font-size:11.5px;font-weight:600;color:#4A5B59;
+    background:#F4F7F6;border:1px solid var(--line);
+    padding:5px 11px;border-radius:10px;display:inline-flex;align-items:center;gap:5px;
+  }
+  .lead{color:#3C4A48;font-size:14.8px}
+  .muted{color:var(--muted);font-size:13px}
+  .lines{
+    direction:ltr;text-align:left;font-family:"Segoe UI",Tahoma,system-ui,sans-serif;
+    font-size:13.6px;font-weight:600;color:#2F4442;
+    background:#F2F7F6;border:1px solid #E1EDEA;border-radius:12px;
+    padding:10px 13px;margin:2px 0 12px;line-height:1.85;letter-spacing:.2px;
+  }
+  .lines div + div{border-top:1px dashed #DCE8E5;margin-top:4px;padding-top:4px}
+  .mline{
+    direction:ltr;text-align:left;font-family:"Segoe UI",Tahoma,system-ui,sans-serif;
+    font-size:12.9px;font-weight:700;color:var(--teal);letter-spacing:0;
+    background:#F4F8F7;border-radius:9px;padding:7px 10px;margin:2px 0 8px;line-height:1.75;
+  }
+  .why-ar{display:block;line-height:1.85}
+
+  /* ---------- term chips ---------- */
+  .terms{display:flex;gap:7px;flex-wrap:wrap;margin:4px 0 14px}
+  .term{
+    direction:ltr;font-size:11.5px;font-weight:700;color:var(--teal);
+    background:var(--gold-soft);border:1px solid #E9D9B6;
+    padding:4px 10px;border-radius:8px;
+  }
+  .note{
+    background:linear-gradient(180deg,#FBF7EE,#F8F2E4);
+    border:1px solid #EBDFC6;border-radius:14px;padding:13px 14px;margin:0 0 14px;
+    font-size:13.5px;color:#4A3F2A;
+  }
+  .note b{color:var(--teal)}
+
+  /* ---------- math ---------- */
+  .eq{
+    direction:ltr;text-align:center;font-family:"Segoe UI",Tahoma,system-ui,sans-serif;
+    font-weight:700;font-size:14.6px;color:var(--teal);
+    background:#F2F7F6;border:1px solid #E1EDEA;border-radius:12px;
+    padding:11px 8px;margin:10px 0;letter-spacing:.2px;
+  }
+  .eq small{font-weight:600;color:var(--muted);font-size:12px;letter-spacing:0}
+  sup{font-size:.72em;vertical-align:super}
+
+  /* ---------- steps ---------- */
+  .steps{list-style:none;margin:0;padding:0}
+  .steps li{position:relative;padding-inline-start:38px;margin-bottom:16px}
+  .steps li:last-child{margin-bottom:0}
+  .steps li::before{
+    content:attr(data-n);
+    position:absolute;inset-inline-start:0;top:1px;
+    width:26px;height:26px;border-radius:50%;
+    background:linear-gradient(160deg,var(--gold-2),var(--gold));
+    color:#2B2213;font-size:12px;font-weight:800;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 2px 6px rgba(198,161,91,.35);
+  }
+  .steps li::after{
+    content:"";position:absolute;inset-inline-start:12.5px;top:30px;bottom:-14px;
+    width:1px;background:linear-gradient(180deg,#E7D8B8,transparent);
+  }
+  .steps li:last-child::after{display:none}
+  .step-t{font-weight:700;font-size:14px;display:block;margin-bottom:3px}
+  .step-b{font-size:13.8px;color:#41504E;display:block}
+
+  /* ---------- practice ---------- */
+  .practice{
+    border:1px solid var(--line);border-radius:16px;padding:15px 14px;margin-bottom:11px;
+    background:linear-gradient(180deg,#FCFDFC,#F8FAF9);
+  }
+  .practice .q{font-size:14px;font-weight:700;margin-bottom:10px;display:block}
+  .practice .q .n{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:21px;height:21px;border-radius:7px;background:var(--teal);color:#fff;
+    font-size:11px;font-weight:800;margin-inline-end:7px;vertical-align:middle;
+  }
+  .reveal-btn{
+    display:inline-flex;align-items:center;gap:6px;
+    background:#fff;border:1px solid #D9E5E2;color:var(--teal);
+    font-family:inherit;font-size:12.5px;font-weight:700;
+    padding:7px 13px;border-radius:10px;cursor:pointer;transition:.18s;
+  }
+  .reveal-btn:hover{border-color:var(--gold);background:var(--gold-soft)}
+  .reveal-btn[aria-expanded="true"]{background:#EDF4F2;border-color:#CBE0DA}
+  .answer{
+    display:none;margin-top:11px;padding:12px 13px;border-radius:12px;
+    background:#fff;border:1px dashed #D6C7A6;font-size:13.5px;color:#3E4C4A;
+    direction:ltr;text-align:left;line-height:1.8;
+  }
+  .answer.open{display:block}
+  .answer .ar{direction:rtl;text-align:right;display:block;margin-top:6px;color:#556361;font-size:12.5px;line-height:1.85}
+  .answer .res{font-weight:800;color:var(--teal);border-top:1px dashed #E0D2B2;margin-top:7px;padding-top:7px}
+
+  /* ---------- quiz ---------- */
+  .quiz-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+  .qcount{font-size:11.5px;font-weight:700;color:var(--muted);letter-spacing:.4px}
+  .bar{height:5px;border-radius:99px;background:#EBEFEE;overflow:hidden;margin:0 0 16px}
+  .bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--gold),var(--teal-2));transition:width .3s}
+  .qcard{border:1px solid var(--line);border-radius:16px;padding:15px 14px;margin-bottom:11px;background:#fff}
+  .qhead{display:flex;gap:10px;margin-bottom:10px}
+  .qnum{
+    flex:0 0 auto;width:24px;height:24px;border-radius:8px;background:#EFF4F3;color:var(--teal);
+    font-size:11.5px;font-weight:800;display:flex;align-items:center;justify-content:center;
+  }
+  .qtext{font-size:14px;font-weight:700;line-height:1.7;margin:0}
+  .qtext .mono{direction:ltr;display:inline-block;font-family:"Segoe UI",Tahoma,sans-serif;letter-spacing:.3px}
+  .opts{display:grid;gap:7px}
+  .opts.two{grid-template-columns:1fr 1fr}
+  .opt{
+    display:flex;align-items:center;gap:10px;
+    border:1px solid #E4EBE9;background:#FCFDFD;border-radius:12px;
+    padding:9px 11px;cursor:pointer;transition:.15s;font-size:13.5px;font-weight:600;color:#3B4A48;
+  }
+  .opt .tick{
+    flex:0 0 auto;width:17px;height:17px;border-radius:50%;
+    border:1.6px solid #C7D3D0;background:#fff;position:relative;transition:.15s;
+  }
+  .opt .ol{flex:1 1 auto;min-width:0;text-align:start;line-height:1.6}
+  .opt .ol[dir="ltr"]{text-align:left}
+  .opt.sel{border-color:var(--teal-2);background:#F1F7F5;box-shadow:0 0 0 1px rgba(21,91,88,.12) inset}
+  .opt.sel .tick{border-color:var(--teal-2);background:var(--teal-2)}
+  .opt.sel .tick::after{content:"";position:absolute;inset:3.5px;border-radius:50%;background:#fff}
+  .quiz.done .opt{cursor:default}
+  .opt.correct{border-color:#9FD3BE;background:var(--ok-soft)}
+  .opt.correct .tick{border-color:var(--ok);background:var(--ok)}
+  .opt.correct .tick::after{content:"";position:absolute;inset:3.5px;border-radius:50%;background:#fff}
+  .opt.wrong{border-color:#E8B4AC;background:var(--bad-soft)}
+  .opt.wrong .tick{border-color:var(--bad);background:var(--bad)}
+  .opt.wrong .tick::after{content:"";position:absolute;inset:3.5px;border-radius:50%;background:#fff}
+  .why{
+    display:none;margin-top:10px;font-size:12.8px;color:#4C5B59;
+    border-inline-start:3px solid var(--gold);padding:2px 0 2px 0;
+    padding-inline-start:10px;line-height:1.8;
+  }
+  .why.show{display:block}
+  .why b{color:var(--teal)}
+
+  .submit{
+    width:100%;border:0;border-radius:15px;padding:15px;
+    background:linear-gradient(160deg,#12494A,#0F3D3E);
+    color:#fff;font-family:inherit;font-size:15px;font-weight:800;letter-spacing:.2px;
+    cursor:pointer;box-shadow:0 10px 22px rgba(15,61,62,.24);transition:.2s;
+  }
+  .submit:active{transform:translateY(1px)}
+  .submit[disabled]{opacity:.45;box-shadow:none;cursor:not-allowed}
+  .submit.done{background:#EDF3F1;color:var(--teal);box-shadow:none;border:1px solid #D8E6E2}
+  .submit-hint{text-align:center;font-size:12px;color:var(--muted);margin:9px 0 0}
+
+  /* ---------- result ---------- */
+  #result{display:none}
+  #result.show{display:block}
+  .score-wrap{display:flex;align-items:center;gap:16px;margin-bottom:6px}
+  .ring{flex:0 0 auto;position:relative;width:86px;height:86px}
+  .ring svg{transform:rotate(-90deg)}
+  .ring .val{
+    position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    direction:ltr;
+  }
+  .ring .val b{font-size:21px;font-weight:800;color:var(--teal);line-height:1}
+  .ring .val span{font-size:9.5px;color:var(--muted);font-weight:700;letter-spacing:.5px;margin-top:2px}
+  .score-txt h3{margin:0 0 3px;font-size:16px}
+  .score-txt p{margin:0;font-size:13.2px;color:var(--muted);line-height:1.75}
+  .praise{
+    margin-top:12px;padding:13px 14px;border-radius:14px;font-size:13.5px;font-weight:600;
+    background:linear-gradient(160deg,#FBF7EE,#F5EEDD);border:1px solid #EBDFC6;color:#4A3F2A;
+  }
+  .again{
+    margin-top:12px;width:100%;background:#fff;border:1px solid #D9E5E2;color:var(--teal);
+    font-family:inherit;font-weight:700;font-size:13.5px;padding:12px;border-radius:13px;cursor:pointer;
+  }
+
+  /* ---------- locked lesson ---------- */
+  .locked{position:relative;overflow:hidden;border-radius:20px;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow);margin-bottom:14px}
+  .locked-inner{padding:20px 18px 150px;filter:blur(3.4px);opacity:.62;pointer-events:none;user-select:none}
+  .locked-veil{
+    position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;
+    text-align:center;padding:22px 20px 26px;gap:4px;
+    background:linear-gradient(180deg,rgba(245,241,232,0) 0%,rgba(245,241,232,.10) 18%,rgba(245,241,232,.88) 42%,rgba(245,241,232,.985) 58%);
+  }
+  .lock-ic{
+    width:42px;height:42px;border-radius:14px;background:linear-gradient(160deg,#12494A,#0F3D3E);
+    display:flex;align-items:center;justify-content:center;margin-bottom:8px;
+    box-shadow:0 8px 18px rgba(15,61,62,.22);
+  }
+  .locked-veil b{font-size:15px;color:var(--ink)}
+  .locked-veil p{margin:2px 0 12px;font-size:12.8px;color:var(--muted);max-width:270px;line-height:1.8}
+  .cta{
+    border:0;border-radius:13px;padding:13px 30px;cursor:pointer;
+    background:linear-gradient(160deg,var(--gold-2),var(--gold));color:#2B2213;
+    font-family:inherit;font-size:14.5px;font-weight:800;letter-spacing:.2px;
+    box-shadow:0 10px 22px rgba(198,161,91,.34);
+  }
+  .cta:active{transform:translateY(1px)}
+  .plan{display:flex;gap:8px;justify-content:center;margin-top:11px;flex-wrap:wrap}
+  .plan span{font-size:10.8px;font-weight:700;color:#5A6A67;background:#fff;border:1px solid var(--line);padding:3px 9px;border-radius:999px}
+
+  /* ---------- footer ---------- */
+  footer{text-align:center;padding:8px 22px 26px;color:#7A8886;font-size:11.5px;line-height:1.9}
+  footer .fn{font-weight:800;color:var(--teal);font-size:12.5px;direction:ltr}
+  footer .ph{direction:ltr;display:inline-block;letter-spacing:.6px;font-weight:700;color:#5A6A67}
+
+  /* ---------- modal ---------- */
+  .overlay{
+    position:fixed;inset:0;background:rgba(9,26,26,.55);backdrop-filter:blur(3px);
+    display:none;align-items:flex-end;justify-content:center;z-index:50;padding:0;
+  }
+  .overlay.show{display:flex}
+  .sheet{
+    width:100%;max-width:460px;background:#fff;border-radius:24px 24px 0 0;
+    padding:22px 20px 26px;box-shadow:0 -20px 50px rgba(0,0,0,.28);
+    animation:up .28s cubic-bezier(.2,.8,.3,1);
+  }
+  @keyframes up{from{transform:translateY(40px);opacity:.6}to{transform:translateY(0);opacity:1}}
+  .sheet .handle{width:38px;height:4px;border-radius:99px;background:#E3E8E7;margin:0 auto 16px}
+  .sheet h3{font-size:17px;margin:0 0 4px;font-weight:800}
+  .sheet .price{
+    direction:ltr;text-align:right;font-size:13px;font-weight:800;color:var(--teal);margin:0 0 12px;
+  }
+  .sheet ul{list-style:none;padding:0;margin:0 0 14px}
+  .sheet li{font-size:13.2px;color:#43524F;padding-inline-start:22px;position:relative;margin-bottom:6px}
+  .sheet li::before{content:"✓";position:absolute;inset-inline-start:0;color:var(--ok);font-weight:800}
+  .demo-note{
+    background:#FFF7E6;border:1px solid #F0DFB8;color:#6B5527;border-radius:12px;
+    padding:10px 12px;font-size:12.2px;line-height:1.8;margin:0 0 14px;
+  }
+  .sheet .close{width:100%;border:0;border-radius:13px;padding:13px;background:#0F3D3E;color:#fff;font-family:inherit;font-weight:800;font-size:14px;cursor:pointer}
+
+  /* ---------- sound, streak, celebration ---------- */
+  .mute{
+    flex:0 0 auto;width:30px;height:30px;border-radius:9px;
+    background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);
+    display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;transition:.15s;
+  }
+  .mute:active{transform:scale(.94)}
+  .mute svg{display:block}
+  .mute .slash{display:none}
+  .mute.off{background:rgba(178,58,46,.3);border-color:rgba(240,154,142,.55)}
+  .mute.off .slash{display:block}
+  .mute.off .wave{opacity:.25}
+  .streak{
+    display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:800;
+    color:#8A6A2F;background:#FBF3E2;border:1px solid #EFE0BF;
+    padding:4px 10px;border-radius:999px;transition:.2s;
+  }
+  .streak b{font-size:12.5px;color:#7A5A1F}
+  .streak.hot{background:#FFF1D6;border-color:#E7C57B;color:#8A5A0F}
+  .streak.pop{animation:pop .34s ease}
+  @keyframes pop{0%{transform:scale(1)}45%{transform:scale(1.18)}100%{transform:scale(1)}}
+  .qcard.locked .opt{cursor:default}
+  .qcard.shake{animation:shake .46s cubic-bezier(.36,.07,.19,.97)}
+  @keyframes shake{10%,90%{transform:translateX(-2px)}20%,80%{transform:translateX(3px)}30%,50%,70%{transform:translateX(-5px)}40%,60%{transform:translateX(5px)}}
+  .qcard.good{animation:glow .55s ease}
+  @keyframes glow{0%{box-shadow:0 0 0 0 rgba(29,122,92,.4)}100%{box-shadow:0 0 0 15px rgba(29,122,92,0)}}
+  .opt{transition:transform .12s,border-color .15s,background .15s}
+  .opt:active{transform:scale(.985)}
+  .stars{display:flex;justify-content:center;gap:12px;margin:16px 0 2px;direction:ltr}
+  .star{font-size:31px;line-height:1;color:#E7E2D6;transform:scale(.9);transition:color .25s}
+  .star.on{color:#E0B34C;text-shadow:0 4px 12px rgba(224,179,76,.45)}
+  .star.pop{animation:starpop .5s cubic-bezier(.2,1.4,.4,1) both}
+  @keyframes starpop{0%{transform:scale(.35) rotate(-20deg)}60%{transform:scale(1.28) rotate(7deg)}100%{transform:scale(1) rotate(0)}}
+  .best{text-align:center;font-size:12px;color:var(--muted);font-weight:700;margin:4px 0 0}
+  .confetti-canvas{position:fixed;inset:0;pointer-events:none;z-index:80}
+  .diag{
+    position:fixed;left:50%;bottom:14px;transform:translate(-50%,26px);z-index:95;
+    width:calc(100% - 28px);max-width:430px;background:#7A2A22;color:#FFF4F1;
+    border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:11px 13px;
+    box-shadow:0 14px 34px rgba(0,0,0,.32);opacity:0;pointer-events:none;transition:.3s;
+    font-size:12.4px;line-height:1.75;display:flex;gap:9px;align-items:center;direction:rtl;
+  }
+  .diag.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+  .diag p{margin:0;flex:1 1 auto}
+  .diag b{color:#FFD9CF}
+  .diag button{
+    flex:0 0 auto;background:#FFF4F1;color:#7A2A22;border:0;border-radius:10px;
+    padding:7px 12px;font-family:inherit;font-size:12px;font-weight:800;cursor:pointer;
+  }
+  .diag button:active{transform:scale(.96)}
+  .diag .x{background:transparent;color:#FFD9CF;font-size:17px;padding:0 4px;line-height:1}
+  /* ---------- english content ---------- */
+  main{text-align:left}
+  h1{text-align:left}
+  .tip{display:block;direction:rtl;text-align:right;color:#6A7A77;font-size:12.5px;margin-top:3px;font-weight:500;line-height:1.8}
+  .step-b .tip{display:block}
+  .answer .ar{direction:ltr;text-align:left}
+  .why-ar{direction:ltr;text-align:left}
+  .qhead{direction:ltr}
+  .qtext{text-align:left}
+  .locked{direction:rtl;text-align:center}
+  /* ---------- snap your work ---------- */
+  .snap-pick{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+  .sp{
+    background:#fff;border:1px solid #D9E5E2;border-radius:12px;padding:9px 6px;cursor:pointer;
+    font-family:inherit;font-size:12.5px;font-weight:800;color:var(--teal);text-align:center;transition:.15s;
+  }
+  .sp small{display:block;font-weight:600;font-size:10.5px;color:#6A7A77;margin-top:2px;direction:ltr}
+  .sp.on{background:var(--gold-soft);border-color:var(--gold);box-shadow:0 0 0 2px rgba(198,161,91,.25)}
+  .sp:active{transform:scale(.97)}
+  .snap-btn{
+    display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:9px;cursor:pointer;
+    background:linear-gradient(135deg,#0F3D3E,#1D7A5C);color:#fff;border-radius:14px;padding:14px 16px;
+    font-weight:800;font-size:15px;box-shadow:0 8px 20px rgba(15,61,62,.28);transition:.15s;
+  }
+  .snap-btn:active{transform:translateY(1px) scale(.99)}
+  .snap-btn small{font-weight:600;font-size:12px;opacity:.85}
+  .snap-alt{display:block;text-align:center;margin-top:10px;font-size:12.5px;color:var(--teal);text-decoration:underline;cursor:pointer}
+  .snap-prev{margin-top:12px;border-radius:12px;overflow:hidden;border:1px solid #D9E5E2;background:#fff;text-align:center}
+  .snap-prev img{display:block;max-width:100%;max-height:230px;margin:0 auto}
+  .snap-busy{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:12px;font-weight:700;color:var(--teal);font-size:14px}
+  .snap-busy[hidden],.snap-prev[hidden],.snap-res[hidden]{display:none}
+  .snap-busy i{width:18px;height:18px;border-radius:50%;border:3px solid #CBE0DA;border-top-color:var(--teal);animation:spin .8s linear infinite;display:block}
+  .snap-busy small{font-weight:600;color:#6A7A77}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .snap-res{margin-top:14px;border-radius:14px;padding:14px;border:1px solid #D9E5E2;background:#fff;font-size:13.8px;line-height:1.75;animation:glow .55s ease}
+  .snap-res .vd{display:inline-block;font-weight:800;font-size:15px;padding:5px 13px;border-radius:999px;margin-bottom:8px}
+  .snap-res.correct{border-color:#9ED3BE;background:#F2FAF6}
+  .snap-res.correct .vd{background:#1D7A5C;color:#fff}
+  .snap-res.almost{border-color:#E4CE9B;background:#FFFAEE}
+  .snap-res.almost .vd{background:#C6A15B;color:#fff}
+  .snap-res.incorrect{border-color:#EBB4AB;background:#FFF5F3}
+  .snap-res.incorrect .vd{background:#B23A2E;color:#fff}
+  .snap-res.unreadable,.snap-res.error{border-color:#CFCFCF;background:#F7F7F6}
+  .snap-res.unreadable .vd,.snap-res.error .vd{background:#6B7573;color:#fff}
+  .snap-res h4{margin:10px 0 3px;font-size:12.5px;letter-spacing:.3px;color:var(--teal);text-transform:uppercase}
+  .snap-res ul{margin:0;padding-left:20px}
+  .snap-res li{margin:2px 0}
+  .snap-res .seen{font-size:12.5px;color:#556361}
+  .snap-res .ar-sum{direction:rtl;text-align:right;margin-top:10px;padding-top:9px;border-top:1px dashed #D6C7A6;font-size:13.2px;color:#3E4C4A;line-height:1.9}
+  .toast{
+    position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);z-index:90;
+    background:rgba(15,61,62,.96);color:#FBF7EE;font-size:12.5px;font-weight:700;
+    padding:8px 15px;border-radius:999px;box-shadow:0 10px 26px rgba(0,0,0,.28);
+    opacity:0;pointer-events:none;transition:.35s;max-width:74vw;text-align:center;line-height:1.6;white-space:nowrap;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .toast svg{vertical-align:-2px;margin-inline-end:5px}
+</style>
+</head>
+<body>
+<div class="app">
+
+  <header class="brand">
+    <div class="brand-row">
+      <div class="mark">π</div>
+      <div class="brand-text">
+        <div class="brand-name">Mathematics with Mr Ahmed Attiya</div>
+        <div class="brand-sub">Prep 2 &middot; Math (Languages)</div>
+      </div>
+    </div>
+    <div class="brand-strip">
+      <span>الصف الثاني الإعدادي</span><span class="sep"></span>
+      <span>الوحدة 1</span><span class="sep"></span>
+      <span>5 دروس</span>
+      <span class="strip-end">
+      <span class="live"><i></i> نشط</span>
+      <button class="mute" id="muteBtn" aria-pressed="false" aria-label="كتم الصوت">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E4CE9B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M11 5 6 9H3v6h3l5 4V5z"></path>
+          <path class="wave" d="M15.6 8.6a5 5 0 0 1 0 6.8"></path>
+          <path class="wave" d="M18.6 6a9 9 0 0 1 0 12"></path>
+          <line class="slash" x1="4" y1="4" x2="20" y2="20" stroke="#F09A8E"></line>
+        </svg>
+      </button>
+      </span>
+    </div>
+  </header>
+
+  <main dir="ltr">
+
+    <!-- nav -->
+    <section class="card">
+      <div class="kicker">PONY Math &middot; Prep 2 &middot; First Term</div>
+      <p class="muted" style="margin:0"><a href="index.html">&larr; All units</a> &nbsp;&middot;&nbsp; Unit 1 of 4</p>
+    </section>
+
+    <!-- unit head -->
+    <section class="card">
+      <div class="kicker">Unit 1 &middot; 5 lessons</div>
+      <h1>Numbers and Their Operations</h1>
+      <p class="ar-title">الأعداد والعمليات عليها</p>
+      <div class="meta-row">
+        <span class="chip">Real numbers</span>
+        <span class="chip">Intervals</span>
+        <span class="chip">Radicals</span>
+        <span class="chip">Laws of exponents</span>
+        <span class="chip">5 lessons</span>
+        <span class="chip">10-question quiz</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="kicker">Lesson 1 &middot; Real numbers</div>
+      <h2>Rational and Irrational Numbers</h2>
+      <p class="lead">A <b>rational</b> number can be written as a/b with b &ne; 0. An <b>irrational</b> number cannot. Together they make the real numbers: R = Q &cup; I.<span class="tip">العدد النسبي ممكن يتكتب على شكل كسر. غير النسبي مش ممكن. الاتنين مع بعض هم الأعداد الحقيقية</span></p>
+      <h2 style="margin-top:18px">Rational</h2>
+      <div class="lines" dir="ltr">
+        <div>3/4, &minus;1/3, 0, 5, 0.2, 13%, &radic;36 = 6, &#8731;(&minus;64) = &minus;4, 0.7&#772; = 7/9</div>
+      </div>
+      <h2 style="margin-top:18px">Irrational</h2>
+      <div class="lines" dir="ltr">
+        <div>&radic;2 (2 is not a perfect square) &nbsp;&middot;&nbsp; &#8731;4 (4 is not a perfect cube)</div>
+        <div>&pi; &asymp; 3.14159&hellip; &nbsp;&middot;&nbsp; golden ratio &phi; &asymp; 1.618&hellip;</div>
+        <div>&radic;5 + 1, &nbsp;2&radic;7, &nbsp;1/&radic;7, &nbsp;&pi;/2 are irrational too</div>
+      </div>
+      <h2 style="margin-top:18px">Which side of the line?</h2>
+      <div class="lines" dir="ltr">
+        <div><b>&radic;8</b> irrational &nbsp;&middot;&nbsp; <b>&#8731;(&minus;8)</b> = &minus;2 rational &nbsp;&middot;&nbsp; <b>&pi; + 2</b> irrational</div>
+        <div><b>&radic;25 + &radic;7</b> irrational &nbsp;&middot;&nbsp; <b>&minus;&radic;(25/49)</b> = &minus;5/7 rational</div>
+      </div>
+      <h2 style="margin-top:18px">Approximating an irrational number</h2>
+      <div class="lines" dir="ltr">
+        <div>16 &lt; 18 &lt; 25, so <b>4 &lt; &radic;18 &lt; 5</b>, closer to 4 (&radic;18 &asymp; 4.24)</div>
+        <div>8 &lt; 25 &lt; 27, so <b>2 &lt; &#8731;25 &lt; 3</b>, closer to 3 (&asymp; 2.92)</div>
+      </div>
+      <h2 style="margin-top:18px">Sets and symbols</h2>
+      <div class="lines" dir="ltr">
+        <div>N &sub; Z &sub; Q &sub; R &nbsp;&middot;&nbsp; I &sub; R &nbsp;&middot;&nbsp; Q &cap; I = &empty;</div>
+        <div>&radic;3 &isin; R &nbsp;&middot;&nbsp; &radic;5 &isin; I &nbsp;&middot;&nbsp; Z &sub; R &nbsp;&middot;&nbsp; Q &#8836; I &nbsp;&middot;&nbsp; &radic;(&minus;4) &notin; R</div>
+      </div>
+      <h2 style="margin-top:18px">Solving in a given set</h2>
+      <div class="lines" dir="ltr">
+        <div><b>5x&sup2; &minus; 3 = 7</b>, x &isin; Q: x = &plusmn;&radic;2 is not rational, so the solution set is <b>&empty;</b></div>
+        <div><b>x&sup3; = 8</b>, x &isin; R: x = <b>2</b></div>
+        <div><b>3x&sup2; + 5 = &minus;4</b>: x&sup2; = &minus;3 has no real root, so <b>&empty;</b></div>
+      </div>
+      <div class="note">There is no real square root of a negative number.<span class="tip">مفيش جذر تربيعي حقيقي لعدد سالب</span></div>
+    </section>
+    <section class="card">
+      <div class="kicker">Lesson 2 &middot; Intervals</div>
+      <h2>Intervals and Their Operations</h2>
+      <p class="lead">Subsets of Z can be listed. Subsets of R cannot, so we write them as <b>intervals</b>, smaller number first.<span class="tip">المجموعات الجزئية من الأعداد الحقيقية بنكتبها على شكل فترات، والعدد الأصغر الأول</span></p>
+      <h2 style="margin-top:18px">Bounded intervals</h2>
+      <div class="lines" dir="ltr">
+        <div><b>[a, b]</b> closed: a &le; x &le; b &nbsp;&middot;&nbsp; <b>]a, b[</b> open: a &lt; x &lt; b</div>
+        <div><b>[a, b[</b>: a &le; x &lt; b &nbsp;&middot;&nbsp; <b>]a, b]</b>: a &lt; x &le; b</div>
+      </div>
+      <h2 style="margin-top:18px">Unbounded intervals</h2>
+      <div class="lines" dir="ltr">
+        <div><b>[a, &infin;[</b>: x &ge; a &nbsp;&middot;&nbsp; <b>]a, &infin;[</b>: x &gt; a</div>
+        <div><b>]&minus;&infin;, a]</b>: x &le; a &nbsp;&middot;&nbsp; <b>]&minus;&infin;, a[</b>: x &lt; a</div>
+        <div>R = ]&minus;&infin;, &infin;[ &nbsp;&middot;&nbsp; R&#8314; = ]0, &infin;[ &nbsp;&middot;&nbsp; R&#8315; = ]&minus;&infin;, 0[ &nbsp;&middot;&nbsp; non-negative = [0, &infin;[</div>
+      </div>
+      <h2 style="margin-top:18px">Operations: X = [&minus;3, 3] and Y = ]&minus;1, 5[</h2>
+      <div class="lines" dir="ltr">
+        <div>X &cap; Y = <b>[&minus;1, 3]</b> &nbsp;&middot;&nbsp; X &cup; Y = <b>[&minus;3, 5[</b></div>
+        <div>X &minus; Y = <b>[&minus;3, &minus;1[</b> &nbsp;&middot;&nbsp; Y &minus; X = <b>]3, 5[</b></div>
+        <div>complement of X = <b>]&minus;&infin;, &minus;3[ &cup; ]3, &infin;[</b></div>
+      </div>
+      <h2 style="margin-top:18px">More examples</h2>
+      <div class="lines" dir="ltr">
+        <div><b>]&minus;&infin;, 2[ &cap; ]&minus;3, &infin;[</b> = ]&minus;3, 2[</div>
+        <div><b>[5, &infin;[ &minus; ]5, &infin;[</b> = {5} &nbsp;&middot;&nbsp; <b>[2, &infin;[ &cap; ]&minus;&infin;, 2[</b> = &empty;</div>
+        <div><b>N &cap; [&minus;3, 3[</b> = {0, 1, 2} &nbsp;&middot;&nbsp; <b>R&#8314; &cap; ]&minus;2, 6]</b> = ]0, 6]</div>
+      </div>
+      <h2 style="margin-top:18px">An interval with a set of numbers</h2>
+      <div class="lines" dir="ltr">
+        <div><b>[3, 7[ &minus; {3, 7}</b> = ]3, 7[ &nbsp;&middot;&nbsp; <b>[3, 7[ &cap; {3, 7}</b> = {3} &nbsp;(7 is not in [3, 7[)</div>
+        <div><b>]3, 7[ &cup; {3, 4}</b> = [3, 7[ &nbsp;&middot;&nbsp; <b>{3, 7} &minus; [3, 7[</b> = {7}</div>
+      </div>
+      <div class="note">Watch the brackets. A square bracket keeps the end point, a reversed bracket drops it.<span class="tip">خلي بالك من الأقواس: القوس المربع بيحتفظ بالنهاية والمقلوب بيشيلها</span></div>
+    </section>
+    <section class="card">
+      <div class="kicker">Lesson 3 &middot; Operations on real numbers</div>
+      <h2>Radical Terms and Their Properties</h2>
+      <p class="lead"><b>Like radical terms</b> have the same index and the same radicand. You add and subtract them like algebraic terms.<span class="tip">الجذور المتشابهة ليها نفس الدليل ونفس ما تحت الجذر، وبنجمعها زي الحدود الجبرية</span></p>
+      <h2 style="margin-top:18px">Add and subtract like radicals</h2>
+      <div class="lines" dir="ltr">
+        <div><b>3&radic;7 + &radic;7</b> = 4&radic;7 &nbsp;&middot;&nbsp; <b>5&#8731;3 &minus; 3&#8731;3 &minus; 2&#8731;3</b> = 0</div>
+        <div><b>4&radic;5 &minus; 2&radic;5 + 5&radic;5 &minus; &radic;5</b> = 6&radic;5</div>
+        <div>5&#8731;2 and 5&radic;2 are <i>not</i> like (different index). 7&radic;2 and 7&radic;3 are <i>not</i> like (different radicand).</div>
+      </div>
+      <h2 style="margin-top:18px">Multiply and divide</h2>
+      <div class="lines" dir="ltr">
+        <div><b>4&radic;3 &times; (&minus;&radic;3)</b> = &minus;4 &times; 3 = &minus;12 &nbsp;&middot;&nbsp; <b>18&radic;7 &divide; (&minus;2&radic;7)</b> = &minus;9</div>
+        <div>&radic;x &times; &radic;x = x &nbsp;&middot;&nbsp; &#8731;x &times; &#8731;x &times; &#8731;x = x</div>
+      </div>
+      <h2 style="margin-top:18px">Rationalising the denominator</h2>
+      <div class="lines" dir="ltr">
+        <div><b>9/&radic;3</b> = 9&radic;3/3 = 3&radic;3</div>
+        <div><b>1/(4 &minus; &radic;2)</b> = (4 + &radic;2)/14 &nbsp;(multiply top and bottom by the conjugate)</div>
+        <div><b>4/(3 + &radic;5)</b> = 3 &minus; &radic;5 &nbsp;&middot;&nbsp; <b>1/(&radic;3 &minus; &radic;2)</b> = &radic;3 + &radic;2</div>
+      </div>
+      <h2 style="margin-top:18px">Expanding</h2>
+      <div class="lines" dir="ltr">
+        <div><b>2&radic;3(5&radic;3 &minus; 4)</b> = 30 &minus; 8&radic;3</div>
+        <div><b>(7&radic;2 &minus; 5)(7&radic;2 + 5)</b> = 98 &minus; 25 = 73</div>
+        <div><b>(5&radic;3 &minus; 2)&sup2;</b> = 75 &minus; 20&radic;3 + 4 = 79 &minus; 20&radic;3</div>
+      </div>
+      <h2 style="margin-top:18px">Inverses</h2>
+      <div class="lines" dir="ltr">
+        <div>2&radic;5: additive inverse &minus;2&radic;5, multiplicative inverse 1/(2&radic;5) = &radic;5/10</div>
+        <div>4 &minus; &radic;3: additive inverse &radic;3 &minus; 4, multiplicative inverse (4 + &radic;3)/13</div>
+      </div>
+      <h2 style="margin-top:18px">Solid shapes</h2>
+      <div class="lines" dir="ltr">
+        <div>Cube of edge s: total area 6s&sup2;, volume s&sup3;</div>
+        <div>Prism 2&radic;3 by 5&radic;3 by 3: volume = <b>90 m&sup3;</b></div>
+      </div>
+      <div class="note">Conjugates multiply to a rational number: (a + &radic;b)(a &minus; &radic;b) = a&sup2; &minus; b.<span class="tip">المرافق لما نضربه بالمقدار بيدينا عدد نسبي</span></div>
+    </section>
+    <section class="card">
+      <div class="kicker">Lesson 4 &middot; Operations on radicals</div>
+      <h2>Simplifying Square and Cube Roots</h2>
+      <p class="lead">Pull perfect squares or cubes out from under the root, then combine the like terms.<span class="tip">اطلّع المربعات الكاملة أو المكعبات الكاملة بره الجذر وبعدين اجمع المتشابه</span></p>
+      <h2 style="margin-top:18px">Simplify first</h2>
+      <div class="lines" dir="ltr">
+        <div><b>&radic;72</b> = 6&radic;2 &nbsp;&middot;&nbsp; <b>&#8731;54</b> = 3&#8731;2 &nbsp;&middot;&nbsp; <b>&#8731;24</b> = 2&#8731;3</div>
+        <div><b>a&radic;b = &radic;(a&sup2;b)</b> &nbsp;&middot;&nbsp; <b>a&#8731;b = &#8731;(a&sup3;b)</b></div>
+        <div>3&radic;(2/3) = &radic;6 &nbsp;&middot;&nbsp; 2&#8731;(&minus;3/4) = &#8731;(&minus;6)</div>
+      </div>
+      <h2 style="margin-top:18px">Combine</h2>
+      <div class="lines" dir="ltr">
+        <div><b>&radic;45 &minus; 2&radic;20 + 2&radic;5</b> = 3&radic;5 &minus; 4&radic;5 + 2&radic;5 = &radic;5</div>
+        <div><b>2&radic;18 + &radic;50 &minus; 6&radic;(1/2)</b> = 6&radic;2 + 5&radic;2 &minus; 3&radic;2 = 8&radic;2</div>
+        <div><b>&#8731;24 + &#8731;3 &minus; 2&#8731;81</b> = 2&#8731;3 + &#8731;3 &minus; 6&#8731;3 = &minus;3&#8731;3</div>
+        <div><b>(&#8731;56 + &#8731;189) &divide; &#8731;7</b> = (2&#8731;7 + 3&#8731;7)/&#8731;7 = 5</div>
+      </div>
+      <h2 style="margin-top:18px">Products</h2>
+      <div class="lines" dir="ltr">
+        <div><b>2&radic;3(&radic;6 + 5)</b> = 6&radic;2 + 10&radic;3</div>
+        <div><b>(&radic;2 + &radic;6)&sup2;</b> = 2 + 2&radic;12 + 6 = 8 + 4&radic;3</div>
+      </div>
+      <h2 style="margin-top:18px">Careful</h2>
+      <div class="lines" dir="ltr">
+        <div>&radic;a + &radic;b is <b>not</b> &radic;(a + b), and &#8731;a + &#8731;b is <b>not</b> &#8731;(a + b).</div>
+      </div>
+      <div class="note">Always check that the radicals are really alike before you add them.<span class="tip">اتأكد إن الجذور متشابهة قبل ما تجمع</span></div>
+    </section>
+    <section class="card">
+      <div class="kicker">Lesson 5 &middot; Laws of exponents</div>
+      <h2>Laws of Exponents in Real Numbers</h2>
+      <p class="lead">a<sup>n</sup> means a multiplied by itself n times. These laws work for any real base (not zero when the exponent is zero or negative).<span class="tip">قوانين الأسس بتشتغل على أي أساس حقيقي، بشرط الأساس ما يبقاش صفر مع الأس الصفري أو السالب</span></p>
+      <h2 style="margin-top:18px">The six laws</h2>
+      <div class="lines" dir="ltr">
+        <div><b>a<sup>m</sup> &times; a<sup>n</sup></b> = a<sup>m+n</sup> &nbsp;&middot;&nbsp; <b>a<sup>m</sup> &divide; a<sup>n</sup></b> = a<sup>m&minus;n</sup></div>
+        <div><b>(ab)<sup>n</sup></b> = a<sup>n</sup>b<sup>n</sup> &nbsp;&middot;&nbsp; <b>(a/b)<sup>n</sup></b> = a<sup>n</sup>/b<sup>n</sup></div>
+        <div><b>a<sup>0</sup></b> = 1 &nbsp;&middot;&nbsp; <b>a<sup>&minus;n</sup></b> = 1/a<sup>n</sup></div>
+      </div>
+      <h2 style="margin-top:18px">Signs</h2>
+      <div class="lines" dir="ltr">
+        <div><b>(&minus;&radic;3)<sup>4</sup></b> = 9 &nbsp;&middot;&nbsp; <b>&minus;(&radic;3)<sup>4</sup></b> = &minus;9 &nbsp;&middot;&nbsp; <b>(&minus;&radic;3)<sup>5</sup></b> = &minus;9&radic;3</div>
+        <div>Even power: positive. Odd power: keeps the sign.</div>
+      </div>
+      <h2 style="margin-top:18px">Zero and negative exponents</h2>
+      <div class="lines" dir="ltr">
+        <div><b>5<sup>&minus;2</sup></b> = 1/25 &nbsp;&middot;&nbsp; <b>(2/3)<sup>&minus;2</sup></b> = 9/4 &nbsp;&middot;&nbsp; <b>(0.1)<sup>&minus;2</sup></b> = 100</div>
+        <div><b>1/(&radic;7)<sup>&minus;3</sup></b> = (&radic;7)<sup>3</sup> = 7&radic;7</div>
+      </div>
+      <h2 style="margin-top:18px">Using the laws</h2>
+      <div class="lines" dir="ltr">
+        <div><b>(&radic;3)<sup>4</sup> &times; (&radic;3)<sup>&minus;9</sup> &times; (&radic;3)<sup>7</sup></b> = (&radic;3)<sup>2</sup> = 3</div>
+        <div><b>(2<sup>2n&minus;1</sup> &times; 3<sup>2n&minus;1</sup>) &divide; 6<sup>2n</sup></b> = 6<sup>2n&minus;1</sup>/6<sup>2n</sup> = 1/6</div>
+        <div><b>(49<sup>n</sup> &times; 9<sup>n</sup>) &divide; 21<sup>n</sup></b> = 21<sup>2n</sup>/21<sup>n</sup> = 21<sup>n</sup></div>
+      </div>
+      <h2 style="margin-top:18px">Given 2<sup>x</sup> = 5</h2>
+      <div class="lines" dir="ltr">
+        <div>2<sup>&minus;x</sup> = 1/5 &nbsp;&middot;&nbsp; 2<sup>x+1</sup> = 2 &times; 5 = 10 &nbsp;&middot;&nbsp; 2<sup>x+2</sup> = 4 &times; 5 = 20</div>
+        <div>Given 3<sup>x</sup> = 4: 3<sup>x+1</sup> = 12 and 3<sup>3&minus;x</sup> = 27/4</div>
+      </div>
+      <div class="note">Powers of ten: 0.1 = 10<sup>&minus;1</sup>, 0.01 = 10<sup>&minus;2</sup>, 0.001 = 10<sup>&minus;3</sup>.<span class="tip">القوى السالبة لـ ١٠ بتدي الكسور العشرية</span></div>
+    </section>
+    <!-- snap your work -->
+    <section class="card" id="snap">
+      <h2>Show your work</h2>
+      <p class="muted" style="margin-bottom:12px">
+        Solve a practice problem on paper. Take a photo of your steps. We will check them and tell you what is right and what to fix.
+        <span class="tip">صوّر حلك وهنصححه لك خطوة بخطوة</span>
+      </p>
+      <div class="snap-pick" id="snapPick" role="radiogroup" aria-label="Choose the problem">
+        <button type="button" class="sp on" data-p="1" role="radio" aria-checked="true">Problem 1<small>(sqrt7 - 2)(sqrt7 + 2)</small></button>
+        <button type="button" class="sp" data-p="2" role="radio" aria-checked="false">Problem 2<small>(2/3) to the power -2</small></button>
+        <button type="button" class="sp" data-p="3" role="radio" aria-checked="false">Problem 3<small>2^x = 5, find 2^(x+2)</small></button>
+      </div>
+      <label class="snap-btn" for="snapCam">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l1.6-2.4h6.8L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"></path><circle cx="12" cy="13.2" r="3.6"></circle></svg>
+        <span>Snap your solution</span>
+        <small>صوّر حلك</small>
+      </label>
+      <input type="file" id="snapCam" accept="image/*" capture="environment" hidden>
+      <label class="snap-alt" for="snapFile">or choose a photo from your gallery</label>
+      <input type="file" id="snapFile" accept="image/*" hidden>
+      <div class="snap-prev" id="snapPrev" hidden><img id="snapImg" alt="Your solution photo"></div>
+      <div class="snap-busy" id="snapBusy" hidden><i></i><span>Checking your work… <small>بنصحح حلك</small></span></div>
+      <div class="snap-res" id="snapRes" hidden></div>
+    </section>
+
+    <!-- quiz -->
+    <section class="card quiz" id="quiz">
+      <h2>Unit 1 Quiz</h2>
+      <div class="quiz-top">
+        <span class="qcount" id="qcount">0 / 10 answered</span>
+        <span class="streak" id="streak"><svg width="11" height="13" viewBox="0 0 24 24" fill="#E08A3C" aria-hidden="true"><path d="M12 2s1.2 3.4-1.1 5.9C8.3 10.5 6 12.3 6 15.2A6 6 0 0 0 18 15c0-2.2-1-4-2-5.3 0 1.5-.9 2.3-1.9 2.3-1.3 0-2.2-1.2-2.2-2.7 0-2.2.9-3.6.9-5.3C12.8 3 12 2 12 2z"/></svg><b id="streakNum">0</b></span>
+      </div>
+      <div class="bar"><i id="barfill"></i></div>
+      <div id="questions"></div>
+      <p class="submit-hint" id="hint">Tap your answer. You will know right away.</p>
+    </section>
+
+    <!-- result -->
+    <section class="card" id="result">
+      <div class="score-wrap">
+        <div class="ring">
+          <svg width="86" height="86" viewBox="0 0 86 86">
+            <circle cx="43" cy="43" r="34" fill="none" stroke="#E9EFED" stroke-width="7"></circle>
+            <circle id="ringbar" cx="43" cy="43" r="34" fill="none" stroke="#C6A15B" stroke-width="7"
+                    stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="213.6"></circle>
+          </svg>
+          <div class="val"><b id="scoreval">0/10</b><span>SCORE</span></div>
+        </div>
+        <div class="score-txt">
+          <h3 id="restitle">Your result</h3>
+          <p id="restext"></p>
+        </div>
+      </div>
+      <div class="stars" id="stars" aria-hidden="true"><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+      <p class="best" id="best"></p>
+      <div class="praise" id="praise"></div>
+      <button class="again" id="again">Try again</button>
+    </section>
+
+    <!-- locked lesson -->
+    <section class="locked" dir="rtl">
+      <div class="locked-inner" aria-hidden="true">
+        <div class="kicker">الدرس 2 من 12</div>
+        <h1>Greatest Common Factor (GCF)</h1>
+        <p class="ar-title">القاسم المشترك الأكبر</p>
+        <div class="eq">24 = 2<sup>3</sup> × 3 &nbsp;&nbsp; 36 = 2<sup>2</sup> × 3<sup>2</sup></div>
+        <p class="muted">خُد العامل المشترك بأصغر أُس … والنتيجة 12.</p>
+      </div>
+      <div class="locked-veil">
+        <div class="lock-ic">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E4CE9B" stroke-width="2" stroke-linecap="round">
+            <rect x="4" y="10" width="16" height="10" rx="2.5"></rect>
+            <path d="M8 10V7.5a4 4 0 0 1 8 0V10"></path>
+          </svg>
+        </div>
+        <b>الدرس 2 مقفول للمشتركين</b>
+        <p>الاشتراك بيفتح الـ 12 درس، بنك الأسئلة الكامل، والامتحانات الشهرية.</p>
+        <button class="cta" id="subscribe">اشترك</button>
+        <div class="plan">
+          <span>شهري</span><span>شرح كامل</span><span>تصحيح فوري</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="fn">Mathematics with Mr Ahmed Attiya</div>
+    <div class="ph">0111 496 4994</div>
+    <div>مذكرة ودرس رقمي — الصف الثاني الإعدادي</div>
+  </footer>
+</div>
+
+<div class="overlay" id="overlay">
+  <div class="sheet">
+    <div class="handle"></div>
+    <h3>اشترك في منصة الصف الثاني الإعدادي</h3>
+    <p class="price">150 EGP / month per student</p>
+    <ul>
+      <li>12 درس كامل بالشرح والأمثلة المحلولة</li>
+      <li>بنك أسئلة وامتحانات بيتصحح فورًا</li>
+      <li>متابعة تقدم الطالب ورسائل لأولياء الأمور</li>
+    </ul>
+    <p class="demo-note">ده نموذج تجريبي للعرض بس — مفيش دفع حقيقي هنا ومفيش أي بيانات بتتسجل.</p>
+    <button class="close" id="closeSheet">تمام</button>
+  </div>
+</div>
+
+<div class="toast" id="soundToast"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E4CE9B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"></path><path d="M15.6 8.6a5 5 0 0 1 0 6.8"></path><path d="M18.6 6a9 9 0 0 1 0 12"></path></svg><span id="toastText"></span></div>
+
+<div class="diag" id="soundDiag" role="status">
+  <p><b>مش سامع الأصوات؟</b> افتح اللينك في <b>كروم</b> وزوّد صوت الموبايل — متصفح واتساب بيسكّت الأصوات. وبعدين دوس «جرّب».</p>
+  <button id="diagRetry">جرّب</button>
+  <button class="x" id="diagClose" aria-label="إغلاق">×</button>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ================= sound engine: in-page WAV clips (HTMLAudioElement) + Web Audio fallback ================= */
+  var SFX = (function(){
+    var muted = false, log = [], toastShown = false, diagShown = false, muteHintShown = false, firstChecked = false;
+    var cache = {}, primed = false, lastFail = "", usedAudio = false, usedWeb = false, lastPath = "";
+    var inApp = /wv\)|FBAN|FBAV|FB_IAB|Instagram|Line\/|WhatsApp|Twitter/i.test(navigator.userAgent || "");
+    try { muted = localStorage.getItem("attiya_muted") === "1"; } catch(e){}
+
+    /* iOS Safari: declare this page as media playback so the ring/silent switch does not silence it */
+    try { if (navigator.audioSession && navigator.audioSession.type !== "playback") navigator.audioSession.type = "playback"; } catch(e){}
+
+    var RATE = 16000;
+    var NOTES = {
+      correct: [{t:0, d:0.11, f:784, w:"tri", v:0.9}, {t:0.075, d:0.19, f:1174.7, w:"tri", v:0.8}],
+      streak:  [{t:0, d:0.09, f:880, w:"tri", v:0.85}, {t:0.075, d:0.09, f:1108.7, w:"tri", v:0.85}, {t:0.15, d:0.22, f:1318.5, w:"tri", v:0.9}],
+      wrong:   [{t:0, d:0.26, f:196, f2:104, w:"saw", v:0.55}, {t:0.05, d:0.22, f:146.8, f2:96, w:"saw", v:0.4}],
+      tap:     [{t:0, d:0.055, f:1046.5, w:"sin", v:0.5}],
+      win:     [{t:0, d:0.3, f:523.3, w:"tri", v:0.8}, {t:0.11, d:0.3, f:659.3, w:"tri", v:0.8}, {t:0.22, d:0.3, f:784, w:"tri", v:0.8}, {t:0.33, d:0.42, f:1046.5, w:"tri", v:0.9}]
+    };
+
+    function b64(bytes){
+      var s = "", CH = 0x4000;
+      for (var i = 0; i < bytes.length; i += CH) s += String.fromCharCode.apply(null, bytes.subarray(i, i + CH));
+      return btoa(s);
+    }
+
+    function wavURI(notes){
+      var total = 0, i, k, n, s, e, p, f, f2, ph, v, env, rel, peak = 0, a, x;
+      for (k = 0; k < notes.length; k++) total = Math.max(total, notes[k].t + notes[k].d);
+      var len = Math.ceil((total + 0.02) * RATE);
+      var buf = new Float32Array(len);
+      for (k = 0; k < notes.length; k++){
+        n = notes[k];
+        s = Math.floor(n.t * RATE);
+        e = Math.min(len, Math.floor((n.t + n.d) * RATE));
+        ph = 0;
+        f2 = n.f2 || n.f;
+        for (i = s; i < e; i++){
+          p = (i - s) / ((e - s) || 1);
+          f = n.f + (f2 - n.f) * p;
+          ph += 2 * Math.PI * f / RATE;
+          if (n.w === "tri") v = 0.78 * Math.sin(ph) + 0.16 * Math.sin(3 * ph);
+          else if (n.w === "saw") v = 0.6 * (Math.sin(ph) + 0.5 * Math.sin(2 * ph) + 0.33 * Math.sin(3 * ph) + 0.25 * Math.sin(4 * ph));
+          else v = Math.sin(ph);
+          env = Math.min(1, (i - s) / (0.010 * RATE));
+          rel = Math.min(1, (e - i) / (Math.min(0.07, n.d * 0.6) * RATE));
+          buf[i] += v * env * rel * n.v;
+        }
+      }
+      for (i = 0; i < len; i++){ a = Math.abs(buf[i]); if (a > peak) peak = a; }
+      var norm = peak > 0 ? 0.92 / peak : 1;
+      var out = new Uint8Array(44 + len * 2);
+      var dv = new DataView(out.buffer);
+      function put(off, str){ for (var j = 0; j < str.length; j++) out[off + j] = str.charCodeAt(j); }
+      put(0, "RIFF"); dv.setUint32(4, 36 + len * 2, true); put(8, "WAVE");
+      put(12, "fmt "); dv.setUint32(16, 16, true); dv.setUint16(20, 1, true); dv.setUint16(22, 1, true);
+      dv.setUint32(24, RATE, true); dv.setUint32(28, RATE * 2, true); dv.setUint16(32, 2, true); dv.setUint16(34, 16, true);
+      put(36, "data"); dv.setUint32(40, len * 2, true);
+      for (i = 0; i < len; i++){
+        x = Math.max(-1, Math.min(1, buf[i] * norm));
+        dv.setInt16(44 + i * 2, x < 0 ? x * 0x8000 : x * 0x7FFF, true);
+      }
+      return "data:audio/wav;base64," + b64(out);
+    }
+
+    function elFor(name){
+      if (cache[name]) return cache[name];
+      if (!NOTES[name]) return null;
+      try {
+        var el = document.createElement("audio");
+        el.preload = "auto";
+        el.volume = 0.95;
+        el.setAttribute("playsinline", "");
+        el.src = wavURI(NOTES[name]);
+        try { el.load(); } catch(e){}
+        cache[name] = el;
+        return el;
+      } catch(e){ lastFail = "build:" + ((e && e.name) || "err"); return null; }
+    }
+
+    /* ---- fallback path: Web Audio oscillators (kept for when an audio element cannot play) ---- */
+    var ctx = null, master = null;
+    function ensure(){
+      if (ctx) return ctx;
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return null;
+      try { ctx = new AC(); } catch(e){ return null; }
+      master = ctx.createGain();
+      master.gain.value = 0.75;
+      try { master.connect(ctx.destination); } catch(e){}
+      return ctx;
+    }
+    function playWeb(name){
+      var c = ensure();
+      if (!c || !master) { lastFail = "no-webaudio"; return false; }
+      if (c.state === "suspended") { try { c.resume(); } catch(e){} }
+      var notes = NOTES[name] || [];
+      for (var k = 0; k < notes.length; k++){
+        var n = notes[k];
+        var t0 = c.currentTime + n.t;
+        var osc = c.createOscillator(), g = c.createGain();
+        osc.type = n.w === "saw" ? "sawtooth" : (n.w === "tri" ? "triangle" : "sine");
+        try { osc.frequency.setValueAtTime(n.f, t0); } catch(e){}
+        if (n.f2) { try { osc.frequency.exponentialRampToValueAtTime(n.f2, t0 + n.d); } catch(e){} }
+        g.gain.setValueAtTime(0.0001, t0);
+        g.gain.exponentialRampToValueAtTime(Math.max(0.001, n.v * 0.45), t0 + 0.012);
+        g.gain.exponentialRampToValueAtTime(0.0001, t0 + n.d);
+        osc.connect(g); g.connect(master);
+        osc.start(t0); osc.stop(t0 + n.d + 0.04);
+      }
+      usedWeb = true; lastPath = "webaudio";
+      return true;
+    }
+
+    function unlock(){
+      var c = ensure();
+      if (c && c.state === "suspended") { try { c.resume(); } catch(e){} }
+      if (primed) return;
+      primed = true;
+      /* warm every clip inside this gesture so later programmatic plays are allowed (iOS) */
+      Object.keys(NOTES).forEach(function(k){
+        var el = elFor(k);
+        if (!el) return;
+        try {
+          el.volume = 0;
+          var p = el.play();
+          if (p && p.then) {
+            p.then(function(){ try { el.pause(); el.currentTime = 0; el.volume = 0.95; } catch(e){} })
+             .catch(function(){ try { el.volume = 0.95; } catch(e){} });
+          } else { try { el.pause(); el.currentTime = 0; el.volume = 0.95; } catch(e){} }
+        } catch(e){ try { el.volume = 0.95; } catch(e2){} }
+      });
+    }
+
+    function play(name){
+      log.push(name); if (log.length > 14) log.shift();
+      if (muted) { muteHint(); return; }
+      var el = elFor(name), started = false;
+      if (el) {
+        try {
+          el.currentTime = 0;
+          var p = el.play();
+          started = true;
+          if (p && p.then) {
+            p.then(function(){ usedAudio = true; lastPath = "audio"; })
+             .catch(function(err){ lastFail = "audio:" + ((err && err.name) || "rejected"); if (!playWeb(name)) showDiag(); });
+          } else { usedAudio = true; lastPath = "audio"; }
+        } catch(e){ lastFail = "audio-threw"; started = false; }
+      }
+      if (!started && !playWeb(name)) showDiag();
+      showToastOnce();
+      if (!firstChecked) {
+        firstChecked = true;
+        setTimeout(function(){
+          if (!usedAudio && !usedWeb) showDiag();
+          else if (inApp) showToast("لو مش سامع صوت: افتح اللينك في كروم — متصفح واتساب بيسكّت الأصوات");
+        }, 900);
+      }
+    }
+
+    function showToast(msg){
+      var t = document.getElementById("soundToast");
+      var txt = document.getElementById("toastText");
+      if (!t) return;
+      if (msg && txt) txt.textContent = msg;
+      t.classList.add("show");
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(function(){ t.classList.remove("show"); }, 3800);
+    }
+    function showToastOnce(){
+      if (toastShown) return;
+      toastShown = true;
+      if (inApp) showToast("لو مش سامع صوت: افتح اللينك في كروم — متصفح واتساب بيسكّت الأصوات");
+    }
+    function muteHint(){
+      if (muteHintShown) return;
+      muteHintShown = true;
+      showToast("الصوت مكتوم — دوس على أيقونة السماعة فوق");
+    }
+    function showDiag(){
+      if (diagShown) return;
+      diagShown = true;
+      var d = document.getElementById("soundDiag");
+      if (d) d.classList.add("show");
+    }
+    function vibrate(p){ try { if (navigator.vibrate) navigator.vibrate(p); } catch(e){} }
+
+    return {
+      unlock: unlock, play: play, vibrate: vibrate, toast: showToast,
+      retry: function(){
+        diagShown = false;
+        var d = document.getElementById("soundDiag");
+        if (d) d.classList.remove("show");
+        unlock();
+        play("streak");
+      },
+      setMuted: function(m){
+        muted = !!m;
+        try { localStorage.setItem("attiya_muted", muted ? "1" : "0"); } catch(e){}
+        if (master) master.gain.value = muted ? 0 : 0.75;
+      },
+      isMuted: function(){ return muted; },
+      debug: function(){
+        return {
+          mode: lastPath || (usedAudio ? "audio" : (usedWeb ? "webaudio" : "none")),
+          state: ctx ? ctx.state : "none",
+          muted: muted, primed: primed, fail: lastFail,
+          session: (function(){ try { return navigator.audioSession ? navigator.audioSession.type : "no-api"; } catch(e){ return "err"; } })(),
+          inApp: inApp,
+          el: (function(){ var e = cache.correct; if (!e) return null;
+            return {paused:e.paused, t:Math.round(e.currentTime*1000)/1000, dur:isFinite(e.duration)?Math.round(e.duration*1000)/1000:-1, ready:e.readyState, err:e.error?e.error.code:null}; })(),
+          log: log.slice()
+        };
+      },
+      wav: function(name){ var el = elFor(name); return el ? el.src : ""; }
+    };
+  })();
+  window.__sfx = SFX;
+
+  ["pointerdown", "touchstart", "click", "keydown"].forEach(function(ev){
+    document.addEventListener(ev, function(){ SFX.unlock(); }, { passive: true });
+  });
+  window.addEventListener("scroll", function(){ SFX.unlock(); }, { passive: true });
+
+  /* ================= mute button ================= */
+  var muteBtn = document.getElementById("muteBtn");
+  function paintMute(){
+    var m = SFX.isMuted();
+    muteBtn.setAttribute("aria-pressed", m ? "true" : "false");
+    muteBtn.classList.toggle("off", m);
+    muteBtn.setAttribute("aria-label", m ? "تشغيل الصوت" : "كتم الصوت");
+  }
+  paintMute();
+  muteBtn.addEventListener("click", function(){
+    SFX.unlock();
+    SFX.setMuted(!SFX.isMuted());
+    paintMute();
+    if (!SFX.isMuted()) SFX.play("tap");
+  });
+
+  /* ================= sound diagnostic ================= */
+  var diagRetryBtn = document.getElementById("diagRetry");
+  var diagCloseBtn = document.getElementById("diagClose");
+  if (diagRetryBtn) diagRetryBtn.addEventListener("click", function(){ SFX.retry(); });
+  if (diagCloseBtn) diagCloseBtn.addEventListener("click", function(){
+    var d = document.getElementById("soundDiag"); if (d) d.classList.remove("show");
+  });
+
+  /* ================= quiz data ================= */
+    var QUIZ = [
+    {
+        "q": "Which of these numbers is irrational?",
+        "opts": [
+            "&radic;16",
+            "&#8731;(&minus;27)",
+            "&radic;5",
+            "0.5"
+        ],
+        "correct": 2,
+        "m": "&radic;16 = 4, &#8731;(&minus;27) = &minus;3 and 0.5 = 1/2 are all rational. &radic;5 is not a perfect square root, so it is irrational.",
+        "a": "Look for a root that is not a perfect square or cube."
+    },
+    {
+        "q": "&radic;18 lies between ...",
+        "opts": [
+            "3 and 4",
+            "4 and 5",
+            "5 and 6",
+            "8 and 9"
+        ],
+        "correct": 1,
+        "m": "16 &lt; 18 &lt; 25, so 4 &lt; &radic;18 &lt; 5.",
+        "a": "Find the perfect squares on each side of 18."
+    },
+    {
+        "q": "]&minus;3, 2] &cap; [0, 5[ = ...",
+        "opts": [
+            "[0, 2]",
+            "]0, 2[",
+            "[0, 2[",
+            "[&minus;3, 5["
+        ],
+        "correct": 0,
+        "m": "The common numbers run from 0 to 2. 0 is in both intervals and 2 is in both, so both ends stay: [0, 2].",
+        "a": "Check each end point in both intervals."
+    },
+    {
+        "q": "[&minus;1, 4[ &minus; {&minus;1, 4} = ...",
+        "opts": [
+            "[&minus;1, 4[",
+            "]&minus;1, 4]",
+            "]&minus;1, 4[",
+            "[&minus;1, 4]"
+        ],
+        "correct": 2,
+        "m": "Taking &minus;1 out opens the left end. 4 was never in the interval, so the right end stays open: ]&minus;1, 4[.",
+        "a": "Remove only what is really inside."
+    },
+    {
+        "q": "3&radic;5 + 2&radic;5 &minus; &radic;5 = ...",
+        "opts": [
+            "4&radic;5",
+            "5&radic;5",
+            "6&radic;5",
+            "4&radic;15"
+        ],
+        "correct": 0,
+        "m": "The radicals are alike, so 3 + 2 &minus; 1 = 4 and the answer is 4&radic;5.",
+        "a": "Add the coefficients, keep &radic;5."
+    },
+    {
+        "q": "(&radic;7 &minus; 2)(&radic;7 + 2) = ...",
+        "opts": [
+            "5",
+            "3",
+            "9",
+            "11"
+        ],
+        "correct": 1,
+        "m": "This is (a &minus; b)(a + b) = a&sup2; &minus; b&sup2; = 7 &minus; 4 = 3.",
+        "a": "Difference of two squares."
+    },
+    {
+        "q": "6/&radic;3 = ...",
+        "opts": [
+            "3&radic;2",
+            "2&radic;3",
+            "6&radic;3",
+            "2"
+        ],
+        "correct": 1,
+        "m": "Multiply top and bottom by &radic;3: 6&radic;3/3 = 2&radic;3.",
+        "a": "Rationalise the denominator."
+    },
+    {
+        "q": "1/(&radic;3 &minus; &radic;2) = ...",
+        "opts": [
+            "&radic;3 &minus; &radic;2",
+            "&radic;3 + &radic;2",
+            "1",
+            "&radic;6"
+        ],
+        "correct": 1,
+        "m": "Multiply by the conjugate (&radic;3 + &radic;2)/(&radic;3 + &radic;2). The bottom becomes 3 &minus; 2 = 1, so the answer is &radic;3 + &radic;2.",
+        "a": "Use the conjugate."
+    },
+    {
+        "q": "(&radic;3)<sup>4</sup> &times; (&radic;3)<sup>&minus;2</sup> = ...",
+        "opts": [
+            "9",
+            "3",
+            "1/3",
+            "27"
+        ],
+        "correct": 1,
+        "m": "Add the exponents: 4 + (&minus;2) = 2, so (&radic;3)<sup>2</sup> = 3.",
+        "a": "Same base: add the exponents."
+    },
+    {
+        "q": "If 2<sup>x</sup> = 5, then 2<sup>x+2</sup> = ...",
+        "opts": [
+            "7",
+            "10",
+            "20",
+            "25"
+        ],
+        "correct": 2,
+        "m": "2<sup>x+2</sup> = 2<sup>x</sup> &times; 2<sup>2</sup> = 5 &times; 4 = 20.",
+        "a": "Split 2<sup>x+2</sup> into 2<sup>x</sup> &times; 2<sup>2</sup>."
+    }
+];
+
+  /* ================= state ================= */
+  var answers = new Array(QUIZ.length).fill(false);
+  var cards = [], optSets = [];
+  var streak = 0, bestStreak = 0, doneCount = 0, finished = false;
+
+  var qWrap = document.getElementById("questions");
+  var barfill = document.getElementById("barfill");
+  var qcount = document.getElementById("qcount");
+  var hint = document.getElementById("hint");
+  var quizEl = document.getElementById("quiz");
+  var streakEl = document.getElementById("streak");
+  var streakNum = document.getElementById("streakNum");
+  var resultEl = document.getElementById("result");
+
+  /* ================= build cards ================= */
+  QUIZ.forEach(function(item, qi){
+    var card = document.createElement("div");
+    card.className = "qcard";
+    card.setAttribute("data-q", qi);
+
+    var head = document.createElement("div");
+    head.className = "qhead";
+    head.innerHTML = '<span class="qnum">' + (qi + 1) + '</span><p class="qtext">' + item.q + '</p>';
+    card.appendChild(head);
+
+    var opts = document.createElement("div");
+    var shortOpts = item.opts.every(function(o){ return o.length <= 9; });
+    opts.className = shortOpts ? "opts two" : "opts";
+    item.opts.forEach(function(o, oi){
+      var el = document.createElement("div");
+      el.className = "opt";
+      el.setAttribute("role", "radio");
+      el.setAttribute("data-o", oi);
+      var arabicOpt = /[\u0600-\u06FF]/.test(o);
+      el.innerHTML = '<span class="tick"></span><span class="ol" dir="' + (arabicOpt ? "rtl" : "ltr") + '">' + o + '</span>';
+      el.addEventListener("click", function(){ pick(qi, oi); });
+      opts.appendChild(el);
+    });
+    card.appendChild(opts);
+
+    var why = document.createElement("div");
+    why.className = "why";
+    why.innerHTML = '<div class="mline">' + item.m + '</div><span class="why-ar"><b>Why?</b> ' + item.a + '</span>';
+    card.appendChild(why);
+
+    qWrap.appendChild(card);
+    cards.push(card);
+    optSets.push(opts);
+  });
+
+  function paintProgress(){
+    qcount.textContent = doneCount + " / " + QUIZ.length + " answered";
+    barfill.style.width = (doneCount / QUIZ.length * 100) + "%";
+    if (finished) return;
+    hint.textContent = doneCount === 0
+      ? "Tap your answer. You will know right away."
+      : (doneCount < QUIZ.length
+        ? ((QUIZ.length - doneCount) + (QUIZ.length - doneCount === 1 ? " question left." : " questions left."))
+        : "Done! Calculating your score…");
+  }
+
+  function paintStreak(){
+    streakNum.textContent = streak;
+    streakEl.classList.toggle("hot", streak > 0);
+    streakEl.classList.remove("pop");
+    void streakEl.offsetWidth;
+    streakEl.classList.add("pop");
+  }
+
+  /* ================= answer ================= */
+  function pick(qi, oi){
+    if (finished) return;
+    var card = cards[qi];
+    if (card.classList.contains("locked")) return;
+
+    SFX.unlock();
+    card.classList.add("locked");
+    var item = QUIZ[qi];
+    var opts = optSets[qi].children;
+    var ok = (oi === item.correct);
+
+    opts[oi].classList.add(ok ? "correct" : "wrong");
+    if (!ok) opts[item.correct].classList.add("correct");
+    card.querySelector(".why").classList.add("show");
+
+    if (ok){
+      streak++;
+      if (streak > bestStreak) bestStreak = streak;
+      SFX.play(streak % 3 === 0 ? "streak" : "correct");
+      SFX.vibrate(15);
+      card.classList.add("good");
+    } else {
+      streak = 0;
+      SFX.play("wrong");
+      SFX.vibrate([35, 45, 35]);
+      card.classList.add("shake");
+      setTimeout(function(){ card.classList.remove("shake"); }, 500);
+    }
+
+    answers[qi] = ok;
+    doneCount++;
+    paintStreak();
+    paintProgress();
+
+    if (doneCount === QUIZ.length) setTimeout(finish, 700);
+  }
+
+  /* ================= result ================= */
+  function finish(){
+    finished = true;
+    var score = answers.filter(Boolean).length;
+    showResult(score);
+  }
+
+  function showResult(score){
+    var pct = score / QUIZ.length;
+    document.getElementById("scoreval").textContent = score + "/" + QUIZ.length;
+
+    var ring = document.getElementById("ringbar");
+    ring.style.transition = "stroke-dashoffset .9s cubic-bezier(.2,.8,.3,1)";
+    ring.style.stroke = pct >= 0.8 ? "#1D7A5C" : (pct >= 0.5 ? "#C6A15B" : "#B23A2E");
+    setTimeout(function(){ ring.style.strokeDashoffset = String(213.6 * (1 - pct)); }, 60);
+
+    var title, text, praise;
+    if (score === 10) {
+      title = "Perfect score!";
+      text = "10 out of 10. This is end-of-year exam level.";
+      praise = "Every answer is right. The next lesson builds on this.";
+    } else if (score >= 8) {
+      title = "Strong work";
+      text = score + " out of 10. Just one small detail left. Check it below.";
+      praise = "One or two mistakes only. Review the question you missed.";
+    } else if (score >= 5) {
+      title = "You have the basics";
+      text = score + " out of 10. You got the idea. You need a little more practice.";
+      praise = "Review the rule: take each prime with its biggest power. Redo the 3 practice problems. Then retake the quiz.";
+    } else {
+      title = "Just starting";
+      text = score + " out of 10. Do not worry. This is your first try at this lesson.";
+      praise = "Read the worked example again, slowly. Open the 3 practice answers. Then retake the quiz.";
+    }
+    document.getElementById("restitle").textContent = title;
+    document.getElementById("restext").textContent = text;
+    document.getElementById("praise").textContent = praise;
+    document.getElementById("best").textContent = "Longest correct streak: " + bestStreak + " of " + QUIZ.length;
+
+    var stars = score === 10 ? 3 : (score >= 8 ? 2 : (score >= 5 ? 1 : 0));
+    var starEls = document.querySelectorAll("#stars .star");
+    Array.prototype.forEach.call(starEls, function(s, i){
+      s.classList.remove("on", "pop");
+      if (i < stars) {
+        setTimeout(function(){ s.classList.add("on"); s.classList.add("pop"); }, 240 + i * 170);
+      }
+    });
+
+    resultEl.classList.add("show");
+    hint.textContent = "Check the correct answers under each question.";
+
+    if (score >= 5) {
+      setTimeout(function(){ SFX.play("win"); confetti(stars); }, 380);
+    }
+
+    setTimeout(function(){
+      resultEl.scrollIntoView({ behavior: "smooth", block: "start" });
+    }, 420);
+  }
+
+
+  /* ================= snap your solution (photo check) ================= */
+  var SNAP = [
+    {
+        "p": "Work out (sqrt(7) - 2)(sqrt(7) + 2). Write the final number.",
+        "ans": "3",
+        "sol": "This is a difference of two squares: (sqrt7)^2 - 2^2 = 7 - 4 = 3."
+    },
+    {
+        "p": "Work out (2/3)^(-2). Write the answer as a fraction.",
+        "ans": "9/4",
+        "sol": "A negative exponent flips the fraction: (2/3)^-2 = (3/2)^2 = 9/4."
+    },
+    {
+        "p": "If 2^x = 5, find the value of 2^(x+2). Write the number only.",
+        "ans": "20",
+        "sol": "2^(x+2) = 2^x x 2^2 = 5 x 4 = 20."
+    }
+];
+  var CHECK_URL = "https://mathcheck.ahmed-attiya-math87.workers.dev/";
+  (function(){
+    var pick = document.getElementById("snapPick");
+    var cam = document.getElementById("snapCam"), gal = document.getElementById("snapFile");
+    var prev = document.getElementById("snapPrev"), img = document.getElementById("snapImg");
+    var busy = document.getElementById("snapBusy"), res = document.getElementById("snapRes");
+    if (!pick || !cam) return;
+    var problem = 1, working = false;
+
+    pick.addEventListener("click", function(e){
+      var b = e.target.closest(".sp"); if (!b) return;
+      SFX.unlock();
+      problem = +b.getAttribute("data-p");
+      [].forEach.call(pick.querySelectorAll(".sp"), function(x){
+        var on = x === b; x.classList.toggle("on", on); x.setAttribute("aria-checked", on ? "true" : "false");
+      });
+      res.hidden = true; prev.hidden = true;
+    });
+
+    function shrink(file){
+      return new Promise(function(ok, bad){
+        var url = URL.createObjectURL(file), im = new Image();
+        im.onload = function(){
+          var max = 1280, w = im.naturalWidth, h = im.naturalHeight, k = Math.min(1, max / Math.max(w, h));
+          var c = document.createElement("canvas"); c.width = Math.round(w * k); c.height = Math.round(h * k);
+          var g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(im, 0, 0, c.width, c.height);
+          URL.revokeObjectURL(url);
+          ok(c.toDataURL("image/jpeg", 0.82));
+        };
+        im.onerror = function(){ URL.revokeObjectURL(url); bad(new Error("bad image")); };
+        im.src = url;
+      });
+    }
+    function li(arr){ return (arr || []).map(function(t){ return "<li>" + esc(t) + "</li>"; }).join(""); }
+    function esc(t){ return String(t == null ? "" : t).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+
+    function show(r){
+      var v = r.verdict, label = {correct:"Correct! ✓", almost:"Almost there", incorrect:"Not yet. Let's fix it", unreadable:"I can't read the photo"}[v] || "Result";
+      var cls = {correct:1, almost:1, incorrect:1, unreadable:1}[v] ? v : "error";
+      var h = '<span class="vd">' + label + '</span>';
+      if (r.answer_seen) h += '<div class="seen">Your answer: <b>' + esc(r.answer_seen) + '</b></div>';
+      if (r.right && r.right.length) h += '<h4>What you did right</h4><ul>' + li(r.right) + '</ul>';
+      if (r.fix && r.fix.length) h += '<h4>What to fix</h4><ul>' + li(r.fix) + '</ul>';
+      if (r.next) h += '<h4>Next step</h4><div>' + esc(r.next) + '</div>';
+      if (r.ar) h += '<div class="ar-sum">' + esc(r.ar) + '</div>';
+      res.className = "snap-res " + cls; res.innerHTML = h; res.hidden = false;
+      res.scrollIntoView({ behavior: "smooth", block: "center" });
+      if (v === "correct") { SFX.play("win"); SFX.vibrate(15); }
+      else if (v === "almost") { SFX.play("correct"); }
+      else if (v === "incorrect") { SFX.play("wrong"); SFX.vibrate([35,45,35]); }
+    }
+    function fail(msg, ar){
+      res.className = "snap-res error";
+      res.innerHTML = '<span class="vd">Something went wrong</span><div>' + esc(msg) + '</div>' + (ar ? '<div class="ar-sum">' + esc(ar) + '</div>' : '');
+      res.hidden = false;
+    }
+
+    function go(file){
+      if (!file || working) return;
+      working = true; res.hidden = true; busy.hidden = false; SFX.unlock();
+      shrink(file).then(function(dataUrl){
+        img.src = dataUrl; prev.hidden = false;
+        var ctl = new AbortController(), t = setTimeout(function(){ ctl.abort(); }, 60000);
+        return fetch(CHECK_URL, {
+          method: "POST", headers: { "Content-Type": "application/json" }, signal: ctl.signal,
+          body: JSON.stringify({ problem: problem, p: (SNAP[problem - 1] || {}).p, ans: (SNAP[problem - 1] || {}).ans, sol: (SNAP[problem - 1] || {}).sol, image: dataUrl })
+        }).then(function(r){ clearTimeout(t); return r.json().then(function(j){ return { ok: r.ok, j: j }; }); });
+      }).then(function(o){
+        busy.hidden = true; working = false;
+        if (o.ok && o.j && o.j.verdict) show(o.j);
+        else if (o.j && o.j.busy) fail("The checker has reached today's free limit. Please try again tomorrow.", "المصحح وصل للحد المجاني النهارده. جرّب تاني بكرة.");
+        else fail((o.j && o.j.error) || "The checker could not read the answer. Try a clearer photo.", "جرّب صورة أوضح وفي ضوء كويس.");
+      }).catch(function(){
+        busy.hidden = true; working = false;
+        fail("No connection to the checker. Check your internet and try again.", "مفيش اتصال بالمصحح. اتأكد من الإنترنت وجرّب تاني.");
+      });
+    }
+    cam.addEventListener("change", function(){ go(cam.files && cam.files[0]); cam.value = ""; });
+    gal.addEventListener("change", function(){ go(gal.files && gal.files[0]); gal.value = ""; });
+  })();
+
+  /* ================= confetti (canvas, no library) ================= */
+  function confetti(stars){
+    var c = document.createElement("canvas");
+    c.className = "confetti-canvas";
+    document.body.appendChild(c);
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var W = window.innerWidth, H = window.innerHeight;
+    c.width = Math.floor(W * dpr); c.height = Math.floor(H * dpr);
+    c.style.width = W + "px"; c.style.height = H + "px";
+    var g = c.getContext("2d");
+    var colors = ["#C6A15B", "#1D7A5C", "#E4CE9B", "#0F3D3E", "#E86A5B", "#F2C14E"];
+    var count = 46 + (stars || 1) * 16;
+    var parts = [];
+    for (var i = 0; i < count; i++){
+      parts.push({
+        x: Math.random() * c.width,
+        y: -20 * dpr - Math.random() * c.height * 0.25,
+        vx: (Math.random() - 0.5) * 2.6 * dpr,
+        vy: (2.2 + Math.random() * 3.2) * dpr,
+        s: (3 + Math.random() * 4) * dpr,
+        rot: Math.random() * 6.28,
+        vr: (Math.random() - 0.5) * 0.32,
+        col: colors[i % colors.length],
+        shape: i % 3
+      });
+    }
+    var start = performance.now();
+    function frame(t){
+      var el = t - start;
+      g.clearRect(0, 0, c.width, c.height);
+      for (var i = 0; i < parts.length; i++){
+        var p = parts[i];
+        p.x += p.vx; p.y += p.vy; p.vy += 0.055 * dpr; p.rot += p.vr;
+        g.save();
+        g.translate(p.x, p.y); g.rotate(p.rot);
+        g.fillStyle = p.col;
+        g.globalAlpha = Math.max(0, 1 - el / 2100);
+        if (p.shape === 0) g.fillRect(-p.s / 2, -p.s / 2, p.s, p.s * 0.6);
+        else if (p.shape === 1) { g.beginPath(); g.arc(0, 0, p.s / 2, 0, 6.283); g.fill(); }
+        else { g.beginPath(); g.moveTo(0, -p.s / 2); g.lineTo(p.s / 2, p.s / 2); g.lineTo(-p.s / 2, p.s / 2); g.closePath(); g.fill(); }
+        g.restore();
+      }
+      if (el < 2200) requestAnimationFrame(frame);
+      else if (c.parentNode) c.parentNode.removeChild(c);
+    }
+    requestAnimationFrame(frame);
+  }
+
+  /* ================= retry ================= */
+  document.getElementById("again").addEventListener("click", function(){
+    finished = false;
+    answers = new Array(QUIZ.length).fill(false);
+    doneCount = 0; streak = 0; bestStreak = 0;
+    cards.forEach(function(card){
+      card.classList.remove("locked", "good", "shake");
+      Array.prototype.forEach.call(card.querySelectorAll(".opt"), function(o){ o.classList.remove("sel", "correct", "wrong"); });
+      card.querySelector(".why").classList.remove("show");
+    });
+    resultEl.classList.remove("show");
+    document.getElementById("ringbar").style.strokeDashoffset = "213.6";
+    Array.prototype.forEach.call(document.querySelectorAll("#stars .star"), function(s){ s.classList.remove("on", "pop"); });
+    document.getElementById("best").textContent = "";
+    paintStreak();
+    paintProgress();
+    quizEl.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+
+  /* ================= practice reveal ================= */
+  Array.prototype.forEach.call(document.querySelectorAll(".reveal-btn"), function(btn){
+    btn.addEventListener("click", function(){
+      var box = document.getElementById(btn.getAttribute("data-target"));
+      var open = box.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      btn.textContent = open ? "Hide answer" : "Show answer";
+      SFX.unlock();
+      SFX.play("tap");
+    });
+  });
+
+  /* ================= subscribe sheet ================= */
+  var overlay = document.getElementById("overlay");
+  document.getElementById("subscribe").addEventListener("click", function(){ overlay.classList.add("show"); });
+  document.getElementById("closeSheet").addEventListener("click", function(){ overlay.classList.remove("show"); });
+  overlay.addEventListener("click", function(e){ if (e.target === overlay) overlay.classList.remove("show"); });
+
+  paintProgress();
+  paintStreak();
+})();
+
+</script>
+</body>
+</html>
