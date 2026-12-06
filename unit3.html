@@ -525,7 +525,7 @@ footer .ph{color:#E4CE9B}
     <div class="brand-strip">
       <span>الصف الثاني الإعدادي</span><span class="sep"></span>
       <span>الوحدة 3</span><span class="sep"></span>
-      <span>3 دروس</span>
+      <span>7 دروس</span>
       <span class="strip-end">
       <span class="live"><i></i> نشط</span>
       <button class="mute" id="muteBtn" aria-pressed="false" aria-label="كتم الصوت">
@@ -550,21 +550,20 @@ footer .ph{color:#E4CE9B}
 
     <!-- unit head -->
     <section class="card">
-      <div class="kicker">Unit 3 &middot; Lessons 1 to 3 of 7</div>
+      <div class="kicker">Unit 3 &middot; Lessons 1 to 7 of 7</div>
       <h1>Geometry</h1>
-      <p class="ar-title">الهندسة: التطابق وفيثاغورث والتوازي</p>
+      <p class="ar-title">الهندسة: التطابق وفيثاغورث والتوازي والمضلعات</p>
       <div class="meta-row">
         <span class="chip">Congruence</span>
         <span class="chip">SSS &middot; SAS &middot; ASA &middot; AAS &middot; RHS</span>
         <span class="chip">Pythagoras' theorem</span>
         <span class="chip">Midsegment of a triangle</span>
-        <span class="chip">3 lessons</span>
-        <span class="chip">10-question quiz</span>
+        <span class="chip">Medians &amp; centroid</span>
+        <span class="chip">Isosceles triangle</span>
+        <span class="chip">Polygons</span>
+        <span class="chip">7 lessons</span>
+        <span class="chip">20-question quiz</span>
       </div>
-    </section>
-
-    <section class="card">
-      <div class="note" style="margin:0">This page covers the first three lessons of Unit 3. The remaining lessons will be added when they are ready.<span class="tip">الصفحة دي فيها أول ٣ دروس من الوحدة ٣، وباقي الدروس هتتضاف قريب</span></div>
     </section>
 
     <section class="card">
@@ -669,6 +668,221 @@ footer .ph{color:#E4CE9B}
       </div>
       <div class="note">Look for the word midpoint. It usually means a midsegment or a bisected side.<span class="tip">لما تلاقي كلمة منتصف، غالبًا فيه قطعة منصفة أو ضلع متنصّف</span></div>
     </section>
+    <section class="card">
+      <div class="kicker">Lesson 4 &middot; Medians of the triangle</div>
+      <h2>Medians of the triangle</h2>
+      <p class="lead">A median goes from a vertex to the midpoint of the opposite side. Every triangle has three, and all three meet at one point.<span class="tip">المتوسط قطعة من رأس المثلث لمنتصف الضلع المقابل، وكل مثلث له ٣ متوسطات بتتقابل كلها في نقطة واحدة</span></p>
+      <h2 style="margin-top:18px">The median and the centroid (Theorem 4-1)</h2>
+      <div class="lines" dir="ltr">
+        <div>A <b>median</b> is a line segment drawn from one vertex to the <b>midpoint</b> of the opposite side. If D is the midpoint of BC, then AD is the median of &Delta;ABC.</div>
+        <div>Every triangle has <b>three</b> medians, and they are <b>concurrent</b>: AD &cap; CE &cap; BF = {M}.</div>
+        <div>That point M is the <b>centroid</b> of the triangle, also called the geometric center or the equilibrium point.</div>
+        <div>If two medians of a triangle meet at a point, that point is the concurrency point of the three medians.</div>
+      </div>
+      <h2 style="margin-top:18px">How the centroid divides a median (Theorem 4-2)</h2>
+      <div class="lines" dir="ltr">
+        <div>From the <b>vertex</b> the ratio is <b>2 : 1</b>: MC = 2 ME and MD = &frac12; AM.</div>
+        <div>From the <b>base</b> the ratio is <b>1 : 2</b>: MD = &#8531; AD and AM = &#8532; AD. The same for every median: FM = &#8531; BF, BM = &#8532; BF, ME = &#8531; CE, CM = &#8532; CE.</div>
+        <div><b>Example:</b> if AD = 9 cm, then MD = &#8531; &times; 9 = 3 cm and AM = &#8532; &times; 9 = 6 cm.</div>
+        <div><b>Corollary:</b> the point that divides a median in the ratio 2 : 1 from the vertex is the centroid of the triangle.</div>
+      </div>
+      <h2 style="margin-top:18px">Worked example: perimeter through the centroid</h2>
+      <div class="lines" dir="ltr">
+        <div>&Delta;ABC is right-angled at B, AC = 10 cm and BC = 8 cm. E and D are the midpoints of AC and BC, and AD &cap; BE = {M}. Find the perimeter of &Delta;AFE.</div>
+        <div>AB&sup2; = 10&sup2; &minus; 8&sup2; = 100 &minus; 64 = 36, so <b>AB = 6 cm</b>.</div>
+        <div>AD and BE are medians, so M is the centroid and M belongs to CF, which makes CF a median and <b>F the midpoint of AB</b>.</div>
+        <div>AF = &frac12; AB = 3 cm, AE = &frac12; AC = 5 cm, and EF = &frac12; CB = 4 cm because E and F are midpoints.</div>
+        <div>Perimeter of &Delta;AFE = 3 + 5 + 4 = <b>12 cm</b>.</div>
+      </div>
+      <h2 style="margin-top:18px">Worked example: the small triangle at the centroid</h2>
+      <div class="lines" dir="ltr">
+        <div>CD and BE are two medians meeting at M, with BM = 6 cm, CB = 13 cm and CD = 12 cm. Find the perimeter of &Delta;EMD.</div>
+        <div>EM = &frac12; BM = 3 cm and MD = &#8531; CD = 4 cm.</div>
+        <div>E and D are the midpoints of AC and AB, so ED = &frac12; CB = 6.5 cm.</div>
+        <div>Perimeter of &Delta;EMD = 3 + 4 + 6.5 = <b>13.5 cm</b>.</div>
+      </div>
+      <h2 style="margin-top:18px">Theorem 4-3: the median from the right angle</h2>
+      <div class="lines" dir="ltr">
+        <div>In a right-angled triangle, the median drawn from the vertex of the right angle equals <b>half the hypotenuse</b>: BD = &frac12; AC.</div>
+        <div><b>Example:</b> &Delta;ABC is right-angled at A, AD is the median, AD = 3X + 6 and BC = 10X. Then 3X + 6 = &frac12; &times; 10X = 5X, so X = 3 and <b>AD = 15 cm</b>.</div>
+        <div><b>Converse:</b> if the median from a vertex equals half the opposite side, the angle at that vertex is <b>90&deg;</b>.</div>
+        <div><b>Example:</b> &Delta;ADB is right-angled at D and E is the midpoint of AB with DE = CE. DE = &frac12; AB, so CE = &frac12; AB, CE is the median of &Delta;ACB, and m(&angle;ACB) = <b>90&deg;</b>.</div>
+      </div>
+      <h2 style="margin-top:18px">Prove it: a centroid inside a parallelogram</h2>
+      <div class="lines" dir="ltr">
+        <div>In the parallelogram ABCD the diagonals meet at M, and N &isin; BM with BN = 2 NM. Prove that E is the midpoint of AB.</div>
+        <div>ABCD is a parallelogram, so <b>M is the midpoint of AC</b>, and BM is the median of &Delta;ABC.</div>
+        <div>BN = 2 NM, so <b>N is the centroid of &Delta;ABC</b>, and therefore N belongs to CE.</div>
+        <div>CE is a median of &Delta;ABC, so <b>E is the midpoint of AB</b>.</div>
+      </div>
+      <h2 style="margin-top:18px">Try it yourself</h2>
+      <div class="lines" dir="ltr">
+        <div>D and E are the midpoints of AB and AC. <b>Find with proof the length of CX.</b></div>
+        <div>O is the centroid of &Delta;XYZ, YO = 8 cm, FO = 5 cm and XG = 18 cm. <b>Find OZ, YE and OX.</b></div>
+        <div>D is the midpoint of CB, M &isin; AD with AM = 2 MD, and CE = 15 cm. <b>Find with proof the length of CM.</b></div>
+        <div>&Delta;ABC is right-angled at B and D is the midpoint of AC. In &Delta;ACZ, Y and X are the midpoints of ZC and AZ. <b>Find the length of BD.</b></div>
+      </div>
+      <div class="note">Two ratios to keep straight: 2 : 1 from the vertex and 1 : 2 from the base. And in any right-angled triangle the median from the right angle is exactly half the hypotenuse.<span class="tip">خد بالك من النسبتين: ٢:١ من الرأس و١:٢ من القاعدة. وفي المثلث القائم المتوسط من الزاوية القائمة = نص الوتر</span></div>
+    </section>
+
+    <section class="card">
+      <div class="kicker">Lesson 5 &middot; Isosceles triangle</div>
+      <h2>Isosceles triangle</h2>
+      <p class="lead">Two equal sides carry two equal base angles. That single fact answers most of the questions in this lesson.<span class="tip">الضلعان المتساويان بيخلّوا زاويتَي القاعدة متساويتين، وده بيفكّ معظم مسائل الدرس</span></p>
+      <h2 style="margin-top:18px">Three triangles by their sides</h2>
+      <div class="lines" dir="ltr">
+        <div><b>Scalene:</b> XY &ne; YZ &ne; XZ, no equal sides.</div>
+        <div><b>Isosceles:</b> AB = AC, two congruent sides. The angle between them is the <b>vertex angle</b>, the third side is the <b>base</b>, and the two angles on it are the <b>base angles</b>.</div>
+        <div><b>Equilateral:</b> DE = EF = DF, all three sides congruent.</div>
+      </div>
+      <h2 style="margin-top:18px">Theorem 5-1: the isosceles triangle theorem</h2>
+      <div class="lines" dir="ltr">
+        <div>The <b>base angles</b> of an isosceles triangle are congruent: if AB &equiv; AC then &angle;B &equiv; &angle;C.</div>
+        <div>The base angles are always <b>acute</b> angles.</div>
+        <div>The vertex angle can be <b>acute, right or obtuse</b>.</div>
+        <div><b>Converse:</b> if two angles of a triangle are congruent, the two sides opposite them are congruent: if &angle;B &equiv; &angle;C then AC &equiv; AB.</div>
+      </div>
+      <h2 style="margin-top:18px">Worked example: find X and y</h2>
+      <div class="lines" dir="ltr">
+        <div><b>(1)</b> DE &equiv; FE, so &angle;D &equiv; &angle;F and m(&angle;D) = m(&angle;F) = 55&deg;, so <b>X = 55</b>. Then m(&angle;E) = 180 &minus; (55 + 55) = 70&deg;, so <b>y = 70</b>.</div>
+        <div><b>(2)</b> AB &equiv; AC, so &angle;B &equiv; &angle;C and m(&angle;B) = m(&angle;C) = 3X&deg;. The interior angles sum to 180&deg;: 6X + 3X + 3X = 180, so 12X = 180 and <b>X = 15</b>, giving m(&angle;B) = 45&deg;.</div>
+        <div>BC // DE with DB a transversal, so m(&angle;D) + m(&angle;B) = 180&deg; (two interior angles on the same side). m(&angle;D) = 180 &minus; 45 = 135&deg;, so <b>y = 135</b>.</div>
+      </div>
+      <h2 style="margin-top:18px">Worked example: prove the triangle is isosceles</h2>
+      <div class="lines" dir="ltr">
+        <div><b>(1)</b> m(&angle;C) = 180 &minus; (71 + 38) = 71&deg;, so m(&angle;C) = m(&angle;B) and <b>AC = AB</b>. The triangle is isosceles.</div>
+        <div><b>(2)</b> DE // CA with DB a transversal, so m(&angle;ACB) = m(&angle;D) = 66&deg; (corresponding angles). Then m(&angle;B) = 180 &minus; (48 + 66) = 66&deg;, so <b>AB = AC</b>.</div>
+        <div><b>(3)</b> MB = MC and m(&angle;M) = 130&deg;, so m(&angle;MBC) = m(&angle;MCB) = (180 &minus; 130) &divide; 2 = 25&deg;. BM bisects &angle;B and CM bisects &angle;C, so m(&angle;ABC) = m(&angle;ACB) = 50&deg; and <b>AB = AC</b>.</div>
+      </div>
+      <h2 style="margin-top:18px">Equilateral triangle</h2>
+      <div class="lines" dir="ltr">
+        <div>An <b>equilateral triangle</b> is a triangle whose three sides are congruent.</div>
+        <div><b>Corollary 1:</b> if a triangle is equilateral then it is equiangular: AB = AC = BC &rarr; &angle;A &equiv; &angle;B &equiv; &angle;C.</div>
+        <div><b>Corollary 2:</b> if a triangle is equiangular then it is equilateral: &angle;A &equiv; &angle;B &equiv; &angle;C &rarr; AB = AC = BC.</div>
+        <div>If one angle of an isosceles triangle is <b>60&deg;</b>, the triangle must be equilateral.</div>
+      </div>
+      <h2 style="margin-top:18px">Worked example: two triangles joined at a side</h2>
+      <div class="lines" dir="ltr">
+        <div>m(&angle;B) = 70&deg; and AB = AC = AD = DC. Find m(&angle;BAD).</div>
+        <div>&Delta;ACD is equilateral (AC = AD = DC), so m(&angle;CAD) = <b>60&deg;</b>.</div>
+        <div>In &Delta;ABC: AB = AC, so m(&angle;B) = m(&angle;ACB) = 70&deg;, and m(&angle;BAC) = 180 &minus; (70 + 70) = 40&deg;.</div>
+        <div>m(&angle;BAD) = 40&deg; + 60&deg; = <b>100&deg;</b>.</div>
+      </div>
+      <h2 style="margin-top:18px">Try it yourself</h2>
+      <div class="lines" dir="ltr">
+        <div>Find the values of X and y: (1) an isosceles triangle with vertex angle X&deg; and an exterior angle y&deg; at a base; (2) AB extended through B to C, a 65&deg; angle at B outside the triangle, with y&deg; inside and x&deg; at the base.</div>
+        <div>Prove that &Delta;ABC is isosceles: (1) angles (4X &minus; 11)&deg;, (3X + 4)&deg; and 82&deg;; (2) 136&deg; at D with 112&deg; at E; (3) 70&deg; at M with 25&deg; and 30&deg; at the base; (4) 2X&deg; at D, (8X &minus; 18)&deg; at C and (5X + 18)&deg; at B.</div>
+        <div>Find X and y: (1) an isosceles triangle with vertex X&deg; and exterior base angle y&deg;; (2) a rhombus with 50&deg; and X&deg; and y&deg;; (3) two isosceles triangles sharing a side with a 100&deg; angle.</div>
+        <div>ED = DC. <b>Prove that &Delta;EDC is an equilateral triangle.</b></div>
+      </div>
+      <div class="note">Every isosceles question is one of three moves: equal sides give equal base angles, equal base angles give equal sides, and the interior angles always sum to 180&deg;.<span class="tip">أي مسألة مثلث متساوي الساقين بتبقى واحدة من ٣ حركات: أضلاع متساوية ← زوايا قاعدة متساوية، أو العكس، ومجموع زوايا المثلث ١٨٠</span></div>
+    </section>
+
+    <section class="card">
+      <div class="kicker">Lesson 6 &middot; Continue the isosceles triangle</div>
+      <h2>Continue the isosceles triangle</h2>
+      <p class="lead">The line of symmetry of an isosceles triangle does three jobs at once: it halves the vertex angle, halves the base, and stands perpendicular to it.<span class="tip">محور تماثل المثلث المتساوي الساقين بيعمل ٣ حاجات مرة واحدة: ينصّف زاوية الرأس، وينصّف القاعدة، ويكون عمودي عليها</span></p>
+      <h2 style="margin-top:18px">Axis of symmetry of a line segment</h2>
+      <div class="lines" dir="ltr">
+        <div>The <b>axis of symmetry</b> of a line segment is the perpendicular straight line passing through its <b>midpoint</b>. If &#8467; &perp; AB and &#8467; bisects AB, then &#8467; is the axis of symmetry of AB.</div>
+        <div><b>Corollary 1:</b> any point on the axis of symmetry of a segment is <b>equidistant from its terminals</b>: if D &isin; &#8467; then DA = DB.</div>
+        <div><b>Corollary 2:</b> any point equidistant from the terminals of a segment <b>lies on its axis of symmetry</b>: if DA = DB then D &isin; &#8467;.</div>
+      </div>
+      <h2 style="margin-top:18px">Worked example: four lengths from one axis</h2>
+      <div class="lines" dir="ltr">
+        <div>&#8467; is the axis of symmetry of AB, and E, D, C belong to &#8467;. AC = 13 cm, DB = 7 cm, MB = 4 cm, AE = (n + 3) cm, BE = (3n &minus; 1) cm and &#8467; &cap; AB = {M}. Find CB, DA, MA and EB.</div>
+        <div>Every point on &#8467; is equidistant from A and B: <b>CB = CA = 13 cm</b>, <b>DA = DB = 7 cm</b>, <b>MA = MB = 4 cm</b> and EB = EA.</div>
+        <div>3n &minus; 1 = n + 3, so 2n = 4 and n = 2. Then <b>EB = 5 cm</b>.</div>
+      </div>
+      <h2 style="margin-top:18px">Axis of symmetry of an isosceles triangle</h2>
+      <div class="lines" dir="ltr">
+        <div>It is the straight line passing through the <b>vertex</b> and perpendicular to the <b>base</b>: if AB = AC and AD &perp; BC, then AD is the axis of symmetry of &Delta;ABC.</div>
+        <div>An isosceles triangle has <b>one</b> axis of symmetry. An equilateral triangle has <b>three</b> (the perpendiculars from its three vertices). A scalene triangle has <b>none</b>.</div>
+        <div><b>Corollary 1:</b> the median from the vertex bisects the vertex angle and is perpendicular to the base.</div>
+        <div><b>Corollary 2:</b> the bisector of the vertex angle bisects the base and is perpendicular to it.</div>
+        <div><b>Corollary 3:</b> the line drawn from the vertex perpendicular to the base bisects both the base and the vertex angle.</div>
+      </div>
+      <h2 style="margin-top:18px">Worked example: one line, two answers</h2>
+      <div class="lines" dir="ltr">
+        <div>&Delta;ABC is isosceles with AB = AC, D &isin; BC, AD &perp; BC, m(&angle;BAD) = 28&deg; and DC = 3 cm. Find m(&angle;BAC) and BC.</div>
+        <div>AD bisects both the vertex angle BAC and the base BC.</div>
+        <div>m(&angle;BAC) = 2 &times; 28&deg; = <b>56&deg;</b> and BC = 2 &times; 3 = <b>6 cm</b>.</div>
+      </div>
+      <h2 style="margin-top:18px">Worked example: prove a line is perpendicular</h2>
+      <div class="lines" dir="ltr">
+        <div>ABC is isosceles with AB = AC. BX bisects &angle;B, CY bisects &angle;C and BX &cap; CY = {M}. Prove that AM &perp; BC.</div>
+        <div>AB = AC, so m(&angle;ABC) = m(&angle;ACB). The bisectors give m(&angle;MBC) = &frac12; m(&angle;ABC) and m(&angle;MCB) = &frac12; m(&angle;ACB), so m(&angle;MBC) = m(&angle;MCB) and <b>MB = MC</b>.</div>
+        <div>A and M are both equidistant from B and C, so both lie on the axis of symmetry of BC. Therefore AM is that axis, and <b>AM &perp; BC</b>.</div>
+      </div>
+      <h2 style="margin-top:18px">The 30&deg; &ndash; 60&deg; &ndash; 90&deg; triangle</h2>
+      <div class="lines" dir="ltr">
+        <div>A <b>30&deg;&ndash;60&deg;&ndash;90&deg; triangle</b> is a right-angled triangle whose two acute angles measure 30&deg; and 60&deg;.</div>
+        <div>The side <b>opposite the 30&deg; angle</b> equals <b>half the hypotenuse</b>: if &Delta;ABC is right-angled at B and m(&angle;A) = 30&deg;, then BC = &frac12; AC.</div>
+        <div>The axis of symmetry of an equilateral triangle cuts it into two congruent 30&deg;&ndash;60&deg;&ndash;90&deg; triangles.</div>
+        <div><b>Example:</b> m(&angle;ACB) = 90&deg;, m(&angle;B) = 30&deg;, AB = 16 cm and D is the midpoint of AB. Then AC = &frac12; &times; 16 = <b>8 cm</b>, CD = &frac12; &times; 16 = <b>8 cm</b> (the median from the right angle), and the perimeter of &Delta;ADC = 8 + 8 + 8 = <b>24 cm</b>.</div>
+      </div>
+      <h2 style="margin-top:18px">Try it yourself</h2>
+      <div class="lines" dir="ltr">
+        <div>&#8467; is the axis of symmetry of AB and D, C belong to &#8467;. <b>Find X and y.</b></div>
+        <div>DB &cap; AC = {M}, AB = AD and CB = CD. <b>Prove that M is the midpoint of BD.</b></div>
+        <div>ABDC is a quadrilateral with AB = AC and DB = DC, AD &cap; BC = {E}, m(&angle;CAD) = 30&deg;, m(&angle;BDC) = 80&deg; and CE = 4 cm. <b>Find m(&angle;DAB), m(&angle;BDE), m(&angle;ACD), BE, AC and the perimeter of &Delta;ABC.</b></div>
+        <div>AB = AC = 10 cm, EB = EC and BC &cap; AE = {D}. <b>Prove that BD = DC.</b> If BC = 12 cm, find DB and AD.</div>
+        <div>m(&angle;ABC) = m(&angle;DBE) = 90&deg;, D is the midpoint of AC, AC = (2X + 5) cm, m(&angle;E) = 30&deg; and DE = (X + 7) cm. <b>Find X.</b></div>
+      </div>
+      <div class="note">When a figure shows an isosceles triangle with a line from the vertex to the base, check for the right-angle mark first. If it is there, you get the halved angle, the halved base and the perpendicular in one step.<span class="tip">لما تشوف مثلث متساوي الساقين وفيه خط من الرأس للقاعدة، دوّر على علامة القائمة الأول: لو موجودة بتاخد نص الزاوية ونص القاعدة والعمودية مرة واحدة</span></div>
+    </section>
+
+    <section class="card">
+      <div class="kicker">Lesson 7 &middot; Interior and exterior angles of polygons</div>
+      <h2>Interior and exterior angles of polygons</h2>
+      <p class="lead">Three formulas answer every question in this lesson: the interior sum, the exterior sum, and the number of diagonals.<span class="tip">٣ قوانين بتحلّ كل الدرس: مجموع الزوايا الداخلية، مجموع الزوايا الخارجية، وعدد الأقطار</span></p>
+      <h2 style="margin-top:18px">First, the words</h2>
+      <div class="lines" dir="ltr">
+        <div>A <b>polygon</b> is a plane closed shape formed from a union of three or more line segments called the <b>sides</b>.</div>
+        <div>The included angle between two adjacent sides is an <b>interior angle</b>.</div>
+        <div>The included angle between a side and the extension of its adjacent side is an <b>exterior angle</b>.</div>
+        <div>A line segment joining two non-consecutive vertices is a <b>diagonal</b>.</div>
+      </div>
+      <h2 style="margin-top:18px">Sum of the interior angles</h2>
+      <div class="lines" dir="ltr">
+        <div>All the diagonals from one vertex divide the polygon into <b>n &minus; 2</b> triangles, and each triangle holds 180&deg;.</div>
+        <div><b>The sum of the measures of the interior angles of a convex polygon = (n &minus; 2) &times; 180&deg;</b>, where n is the number of sides.</div>
+        <div><b>Example:</b> a fountain base in the shape of a quadrilateral has angles 12X&deg;, 11X&deg;, 8X&deg; and 14X&deg;. (4 &minus; 2) &times; 180 = 360, so 45X = 360, X = 8, and the angles are <b>96&deg;, 88&deg;, 64&deg; and 112&deg;</b>.</div>
+        <div><b>Example:</b> if the interior sum is 900&deg;, then (n &minus; 2) = 900 &divide; 180 = 5, so <b>n = 7 sides</b>. If it is 1,620&deg;, n &minus; 2 = 9 and <b>n = 11 sides</b>.</div>
+      </div>
+      <h2 style="margin-top:18px">Sum of the exterior angles</h2>
+      <div class="lines" dir="ltr">
+        <div>Use one exterior angle at each vertex. At any vertex the interior and exterior angles add up to 180&deg;: m(&angle;1) + m(&angle;2) = 180&deg;.</div>
+        <div><b>The sum of the measures of the exterior angles of a convex n-sided polygon is 360&deg;</b>, whatever n is.</div>
+        <div><b>Example:</b> a triangle with exterior angles X&deg;, (X + 8)&deg; and (X + 4)&deg;: 3X + 12 = 360, so <b>X = 116</b>.</div>
+        <div><b>Example:</b> exterior angles 7a&deg;, 2a&deg;, 6a&deg;, 3a&deg; and 2a&deg;: 20a = 360, a = 18. The exterior angle at V is 36&deg;, so <b>X = 180 &minus; 36 = 144</b>.</div>
+      </div>
+      <h2 style="margin-top:18px">Angles of a regular polygon</h2>
+      <div class="lines" dir="ltr">
+        <div>A polygon is <b>regular</b> when all its sides are equal in length <b>and</b> all its interior angles are equal in measure.</div>
+        <div>Interior angle = <b>(n &minus; 2) &times; 180&deg; &divide; n</b>. Exterior angle = <b>360&deg; &divide; n</b>.</div>
+        <div><b>Example:</b> an interior angle of 140&deg;: 180n &minus; 360 = 140n, so 40n = 360 and <b>n = 9 sides</b>.</div>
+        <div><b>Example:</b> an exterior angle of 72&deg;: 360 &divide; n = 72, so <b>n = 5 sides</b>.</div>
+      </div>
+      <h2 style="margin-top:18px">Number of diagonals</h2>
+      <div class="lines" dir="ltr">
+        <div>The number of diagonals of a convex polygon with n sides = <b>n(n &minus; 3) &divide; 2</b>.</div>
+        <div><b>Example:</b> a nonagon has 9(9 &minus; 3) &divide; 2 = <b>27 diagonals</b>.</div>
+        <div><b>Example:</b> a polygon with 54 diagonals: n(n &minus; 3) = 108, n&sup2; &minus; 3n &minus; 108 = 0, (n + 9)(n &minus; 12) = 0. n = &minus;9 is refused, so <b>n = 12 sides</b>.</div>
+        <div><b>Example:</b> a regular polygon with 9 diagonals and a perimeter of 54 cm: n(n &minus; 3) = 18, (n + 3)(n &minus; 6) = 0, so n = 6 and the side = 54 &divide; 6 = <b>9 cm</b>.</div>
+      </div>
+      <h2 style="margin-top:18px">Try it yourself</h2>
+      <div class="lines" dir="ltr">
+        <div>A hexagonal dining table has angles 6X&deg;, (5X &minus; 8)&deg;, (4.5X + 5)&deg;, 5.25X&deg;, (5X + 8)&deg; and (4X + 1)&deg;. <b>Find each interior angle.</b></div>
+        <div><b>Find the number of sides</b> of the convex polygon whose interior angles sum to 2,880&deg;, and to 1,800&deg;.</div>
+        <div><b>Find X:</b> (1) a quadrilateral with exterior angles 8X&deg;, 7X&deg;, 11X&deg; and 14X&deg;; (2) a pentagon with exterior angles (10Z + 1)&deg;, (3Z + 8)&deg;, 5Z&deg;, 10Z&deg; and (4Z &minus; 1)&deg;.</div>
+        <div><b>Find the number of sides</b> of the regular polygon whose exterior angle is 30&deg;, and whose interior angle is 156&deg;.</div>
+        <div><b>Find the number of diagonals</b> of a convex heptagon, and the number of sides of a convex polygon with 44 diagonals.</div>
+        <div>A regular convex polygon with 20 diagonals and a side length of 5 cm. <b>Find its perimeter.</b></div>
+      </div>
+      <div class="note">Check which sum the question gives you. Angles in X inside the shape are an interior sum, angles outside on the extensions are a 360&deg; sum.<span class="tip">شوف السؤال بيديك أي مجموع: زوايا X جوّه الشكل = مجموع داخلي، وزوايا على الامتدادات بره = ٣٦٠</span></div>
+    </section>
+
     <!-- snap your work -->
     <section class="card" id="snap">
       <h2>Show your work</h2>
@@ -698,7 +912,7 @@ footer .ph{color:#E4CE9B}
     <section class="card quiz" id="quiz">
       <h2>Unit 3 Quiz</h2>
       <div class="quiz-top">
-        <span class="qcount" id="qcount">0 / 10 answered</span>
+        <span class="qcount" id="qcount">0 / 20 answered</span>
         <span class="streak" id="streak"><svg width="11" height="13" viewBox="0 0 24 24" fill="#E08A3C" aria-hidden="true"><path d="M12 2s1.2 3.4-1.1 5.9C8.3 10.5 6 12.3 6 15.2A6 6 0 0 0 18 15c0-2.2-1-4-2-5.3 0 1.5-.9 2.3-1.9 2.3-1.3 0-2.2-1.2-2.2-2.7 0-2.2.9-3.6.9-5.3C12.8 3 12 2 12 2z"/></svg><b id="streakNum">0</b></span>
       </div>
       <div class="bar"><i id="barfill"></i></div>
@@ -1158,6 +1372,127 @@ footer .ph{color:#E4CE9B}
         "m": "Each side of ABC is twice a midsegment, so the perimeter is 2 &times; (5 + 3 + 6) = 28 cm.",
         "a": "Double the perimeter of the midsegment triangle."
     }
+,
+    {
+        "q": "The three medians of a triangle ...",
+        "opts": [
+            "are parallel to each other",
+            "are concurrent at one point",
+            "are all equal in length",
+            "are perpendicular to the sides"
+        ],
+        "correct": 1,
+        "m": "Theorem 4-1: the medians of a triangle are concurrent, and their point of intersection is the centroid.",
+        "a": "Three medians, one point."
+    },
+    {
+        "q": "The centroid of a triangle divides each median in the ratio ... from the vertex.",
+        "opts": [
+            "1 : 2",
+            "2 : 1",
+            "1 : 3",
+            "3 : 1"
+        ],
+        "correct": 1,
+        "m": "From the vertex the ratio is 2 : 1, and from the base it is 1 : 2.",
+        "a": "The long piece is next to the vertex."
+    },
+    {
+        "q": "In a right-angled triangle, the length of the median drawn from the vertex of the right angle equals ...",
+        "opts": [
+            "the hypotenuse",
+            "half the hypotenuse",
+            "twice the hypotenuse",
+            "a third of the hypotenuse"
+        ],
+        "correct": 1,
+        "m": "Theorem 4-3: BD = &frac12; AC when BD is the median from the right angle B.",
+        "a": "Half, always."
+    },
+    {
+        "q": "In an isosceles triangle, the base angles are ...",
+        "opts": [
+            "always 60&deg;",
+            "congruent and acute",
+            "right angles",
+            "supplementary"
+        ],
+        "correct": 1,
+        "m": "Theorem 5-1: the base angles of an isosceles triangle are congruent, and they are always acute angles.",
+        "a": "Equal, and both less than 90&deg;."
+    },
+    {
+        "q": "If one angle of an isosceles triangle measures 60&deg;, then the triangle is ...",
+        "opts": [
+            "right-angled",
+            "obtuse-angled",
+            "equilateral",
+            "scalene"
+        ],
+        "correct": 2,
+        "m": "60&deg; forces the other two angles to be 60&deg; as well, so all three sides are equal.",
+        "a": "Three angles of 60&deg;."
+    },
+    {
+        "q": "The axis of symmetry of a line segment is ...",
+        "opts": [
+            "any line passing through its midpoint",
+            "the perpendicular line passing through its midpoint",
+            "the line along the segment itself",
+            "the perpendicular at one of its endpoints"
+        ],
+        "correct": 1,
+        "m": "It must pass through the midpoint and be perpendicular to the segment. Any point on it is equidistant from the two endpoints.",
+        "a": "Perpendicular, through the middle."
+    },
+    {
+        "q": "In a 30&deg;&ndash;60&deg;&ndash;90&deg; triangle, the side opposite the 30&deg; angle equals ...",
+        "opts": [
+            "the hypotenuse",
+            "half the hypotenuse",
+            "&frac13; of the hypotenuse",
+            "twice the hypotenuse"
+        ],
+        "correct": 1,
+        "m": "The side opposite 30&deg; is half the hypotenuse: BC = &frac12; AC when m(&angle;A) = 30&deg;.",
+        "a": "The smallest side is half the longest."
+    },
+    {
+        "q": "The number of axes of symmetry of an equilateral triangle is ...",
+        "opts": [
+            "one",
+            "two",
+            "three",
+            "none"
+        ],
+        "correct": 2,
+        "m": "The three perpendiculars drawn from the vertices to the opposite sides are its three axes of symmetry. A scalene triangle has none.",
+        "a": "One from each vertex."
+    },
+    {
+        "q": "The sum of the measures of the exterior angles of a convex polygon (one at each vertex) is ...",
+        "opts": [
+            "180&deg;",
+            "360&deg;",
+            "(n &minus; 2) &times; 180&deg;",
+            "540&deg;"
+        ],
+        "correct": 1,
+        "m": "However many sides the polygon has, the exterior angles add up to 360&deg;.",
+        "a": "One full turn."
+    },
+    {
+        "q": "A regular polygon has an exterior angle of 72&deg;. The number of its sides is ...",
+        "opts": [
+            "4",
+            "5",
+            "6",
+            "10"
+        ],
+        "correct": 1,
+        "m": "360 &divide; n = 72, so n = 5. It is a regular pentagon.",
+        "a": "360 divided by the exterior angle."
+    }
 ];
 
   /* ================= state ================= */
@@ -1284,29 +1619,30 @@ footer .ph{color:#E4CE9B}
     setTimeout(function(){ ring.style.strokeDashoffset = String(213.6 * (1 - pct)); }, 60);
 
     var title, text, praise;
-    if (score === 10) {
+    var total = QUIZ.length;
+    if (pct === 1) {
       title = "Perfect score!";
-      text = "10 out of 10. This is end-of-year exam level.";
+      text = score + " out of " + total + ". This is end-of-year exam level.";
       praise = "Every answer is right. The next lesson builds on this.";
-    } else if (score >= 8) {
+    } else if (pct >= 0.8) {
       title = "Strong work";
-      text = score + " out of 10. Just one small detail left. Check it below.";
+      text = score + " out of " + total + ". Just one small detail left. Check it below.";
       praise = "One or two mistakes only. Review the question you missed.";
-    } else if (score >= 5) {
+    } else if (pct >= 0.5) {
       title = "You have the basics";
-      text = score + " out of 10. You got the idea. You need a little more practice.";
-      praise = "Review the rule: take each prime with its biggest power. Redo the 3 practice problems. Then retake the quiz.";
+      text = score + " out of " + total + ". You got the idea. You need a little more practice.";
+      praise = "Read the explanation under each question you missed, then retake the quiz.";
     } else {
       title = "Just starting";
-      text = score + " out of 10. Do not worry. This is your first try at this lesson.";
-      praise = "Read the worked example again, slowly. Open the 3 practice answers. Then retake the quiz.";
+      text = score + " out of " + total + ". Do not worry. This is your first try at this unit.";
+      praise = "Go back to the worked examples in each lesson, one lesson at a time. Then retake the quiz.";
     }
     document.getElementById("restitle").textContent = title;
     document.getElementById("restext").textContent = text;
     document.getElementById("praise").textContent = praise;
     document.getElementById("best").textContent = "Longest correct streak: " + bestStreak + " of " + QUIZ.length;
 
-    var stars = score === 10 ? 3 : (score >= 8 ? 2 : (score >= 5 ? 1 : 0));
+    var stars = pct === 1 ? 3 : (pct >= 0.8 ? 2 : (pct >= 0.5 ? 1 : 0));
     var starEls = document.querySelectorAll("#stars .star");
     Array.prototype.forEach.call(starEls, function(s, i){
       s.classList.remove("on", "pop");
