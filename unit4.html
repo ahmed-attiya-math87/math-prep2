@@ -559,7 +559,8 @@ footer .ph{color:#E4CE9B}
         <span class="chip">Arithmetic mean</span>
         <span class="chip">Median &middot; Mode</span>
         <span class="chip">2 lessons</span>
-        <span class="chip">10-question quiz</span>
+        <span class="chip">Summary &amp; model exam</span>
+        <span class="chip">20-question quiz</span>
       </div>
     </section>
 
@@ -634,6 +635,33 @@ footer .ph{color:#E4CE9B}
       <div class="note">For a table with intervals the mean, the median and the mode are all <b>estimates</b>, because an interval tells you where the values lie and not their exact values.<span class="tip">الوسط والوسيط والمنوال في جدول بفترات كلهم تقديرات، لأن الفترة بتقول مكان القيم مش قيمتها بالظبط</span></div>
     </section>
 
+    <section class="card">
+      <div class="kicker">Unit 4 &middot; Summary</div>
+      <h2>Unit Summary: The Median from the Curve and from the Table</h2>
+      <p class="lead">One worked example brings the whole unit together: the wages of 50 workers.<span class="tip">مثال واحد بيجمع الوحدة كلها: أجور ٥٠ عامل</span></p>
+      <div class="lines" dir="ltr">
+        <div>Intervals 300&ndash;, 400&ndash;, 500&ndash;, 600&ndash;, 700&ndash; &nbsp;&rarr;&nbsp; frequency 8, 12, 18, 7, 5 &nbsp;(&Sigma;f = 50)</div>
+        <div>Cumulative: less than 300 &rarr; 0, less than 400 &rarr; 8, less than 500 &rarr; 20, less than 600 &rarr; 38, less than 700 &rarr; 45, less than 800 &rarr; 50</div>
+        <div>Order of the median = 50 &divide; 2 = 25</div>
+      </div>
+      <h2 style="margin-top:18px">Graphical solution</h2>
+      <div class="lines" dir="ltr">
+        <div>Plot each cumulative frequency against the upper limit of its interval, then join the points with a smooth curve.</div>
+        <div>Go across from 25 on the vertical axis to the curve, then down to the horizontal axis.</div>
+        <div>The median &asymp; 530 pounds.</div>
+      </div>
+      <h2 style="margin-top:18px">Algebraic solution</h2>
+      <div class="lines" dir="ltr">
+        <div>25 lies between 20 (less than 500) and 38 (less than 600), so the median is inside the interval 500&ndash;600.</div>
+        <div>(Q<sub>2</sub> &minus; 500) &divide; (600 &minus; 500) = (25 &minus; 20) &divide; (38 &minus; 20)</div>
+        <div>(Q<sub>2</sub> &minus; 500) &divide; 100 = 5 &divide; 18 &nbsp;&rarr;&nbsp; Q<sub>2</sub> = 500 + 500 &divide; 18 = 527 7/9</div>
+        <div>Q<sub>2</sub> = 527 7/9 &asymp; 530 pounds, the same value the curve gives.</div>
+      </div>
+      <div class="note">Both answers are estimates. The curve gives a quick reading and the equation gives the exact fraction, so use the curve to check your algebra.<span class="tip">الإجابتين تقديريتين. المنحنى قراءة سريعة والمعادلة بتديك الكسر بالظبط، فاستخدم المنحنى للتأكد</span></div>
+    </section>
+
+    
+
     <section class="card" id="snap">
       <h2>Show your work</h2>
       <p class="muted" style="margin-bottom:12px">
@@ -662,7 +690,7 @@ footer .ph{color:#E4CE9B}
     <section class="card quiz" id="quiz">
       <h2>Unit 4 Quiz</h2>
       <div class="quiz-top">
-        <span class="qcount" id="qcount">0 / 10 answered</span>
+        <span class="qcount" id="qcount">0 / 20 answered</span>
         <span class="streak" id="streak"><svg width="11" height="13" viewBox="0 0 24 24" fill="#E08A3C" aria-hidden="true"><path d="M12 2s1.2 3.4-1.1 5.9C8.3 10.5 6 12.3 6 15.2A6 6 0 0 0 18 15c0-2.2-1-4-2-5.3 0 1.5-.9 2.3-1.9 2.3-1.3 0-2.2-1.2-2.2-2.7 0-2.2.9-3.6.9-5.3C12.8 3 12 2 12 2z"/></svg><b id="streakNum">0</b></span>
       </div>
       <div class="bar"><i id="barfill"></i></div>
@@ -679,7 +707,7 @@ footer .ph{color:#E4CE9B}
             <circle id="ringbar" cx="43" cy="43" r="34" fill="none" stroke="#C6A15B" stroke-width="7"
                     stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="213.6"></circle>
           </svg>
-          <div class="val"><b id="scoreval">0/10</b><span>SCORE</span></div>
+          <div class="val"><b id="scoreval">0/20</b><span>SCORE</span></div>
         </div>
         <div class="score-txt">
           <h3 id="restitle">Your result</h3>
@@ -1121,6 +1149,126 @@ footer .ph{color:#E4CE9B}
         "correct": 1,
         "m": "n = 40, so the order of the median is 20. The cumulative frequencies are 0, 6, 14, 26, so 20 lies in 12&ndash;: (Q&#8322; &minus; 12) &divide; 6 = (20 &minus; 14) &divide; 12, giving Q&#8322; = 15.",
         "a": "Find the order of the median, then the interval that contains it."
+    },
+    {
+        "q": "Assessment &middot; From the ascending cumulative frequency table (less than 142 &rarr; 0, less than 148 &rarr; 4, less than 154 &rarr; 12, less than 160 &rarr; 32, less than 166 &rarr; 44, less than 172 &rarr; 50), what is the value of the median?",
+        "opts": [
+            "154.9",
+            "155.9",
+            "157.9",
+            "160.9"
+        ],
+        "correct": 2,
+        "m": "Order of the median = 50 &divide; 2 = 25, which lies in 154&ndash;160: (Q&#8322; &minus; 154) &divide; 6 = (25 &minus; 12) &divide; (32 &minus; 12) = 13/20, so Q&#8322; = 157.9.",
+        "a": "Order 25, then the interval that contains it."
+    },
+    {
+        "q": "Assessment &middot; If the arithmetic mean of a frequency table is 24.5 and &Sigma;(f &middot; X&#8344;) = 980, what is the value of &Sigma;f?",
+        "opts": [
+            "40",
+            "50",
+            "60",
+            "70"
+        ],
+        "correct": 0,
+        "m": "&Sigma;f = &Sigma;(f &middot; X&#8344;) &divide; x&#772; = 980 &divide; 24.5 = 40.",
+        "a": "Rearrange the mean formula."
+    },
+    {
+        "q": "Assessment &middot; What is the centre of the third interval of the intervals 6&ndash;, 10&ndash;, 14&ndash;, 18&ndash;, &hellip;?",
+        "opts": [
+            "12",
+            "14",
+            "16",
+            "18"
+        ],
+        "correct": 2,
+        "m": "The third interval is 14&ndash;18, so its centre is (14 + 18) &divide; 2 = 16.",
+        "a": "Count three intervals, then average its limits."
+    },
+    {
+        "q": "Assessment &middot; The intervals 2&ndash;, 6&ndash;, 10&ndash;, 14&ndash;, 18&ndash;, 22&ndash;, 26&ndash; have frequencies k, 6, 7, 11, 8, k&sup2; + 1, 1 and the total is 40. The value of k = &hellip;",
+        "opts": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "correct": 1,
+        "m": "The known frequencies add up to 33, so k + (k&sup2; + 1) = 7 and k&sup2; + k &minus; 6 = 0, giving k = 2.",
+        "a": "Use the total frequency, then solve the quadratic."
+    },
+    {
+        "q": "Assessment &middot; Using the same table with k = 2, the arithmetic mean is &hellip;",
+        "opts": [
+            "14.6",
+            "15.2",
+            "15.6",
+            "16.4"
+        ],
+        "correct": 2,
+        "m": "Frequencies 2, 6, 7, 11, 8, 5, 1 with centres 4, 8, 12, 16, 20, 24, 28: &Sigma;(f &middot; X&#8344;) = 624 and &Sigma;f = 40, so x&#772; = 15.6.",
+        "a": "Multiply each frequency by its interval centre."
+    },
+    {
+        "q": "Model exam &middot; If the lower limit of an interval is 12 and its centre is 13.5, then the upper limit of the interval is &hellip;",
+        "opts": [
+            "13.5",
+            "14",
+            "15",
+            "25.5"
+        ],
+        "correct": 2,
+        "m": "Centre = (lower + upper) &divide; 2, so 13.5 = (12 + upper) &divide; 2 and upper = 15.",
+        "a": "Work backwards from the centre."
+    },
+    {
+        "q": "Assessment &middot; The intervals 2&ndash;, 6&ndash;, 10&ndash;, 14&ndash;, 18&ndash;, 22&ndash;, 26&ndash; have frequencies 4, 6, 11, k, 14, 8, 5 and the total is 60. The value of k = &hellip;",
+        "opts": [
+            "9",
+            "11",
+            "12",
+            "14"
+        ],
+        "correct": 2,
+        "m": "The known frequencies add up to 48, so k = 60 &minus; 48 = 12.",
+        "a": "Subtract from the total."
+    },
+    {
+        "q": "Assessment &middot; With k = 12 in that table, estimate the median value.",
+        "opts": [
+            "15",
+            "16",
+            "17",
+            "18"
+        ],
+        "correct": 2,
+        "m": "Cumulative 0, 4, 10, 21, 33, &hellip; and the order is 60 &divide; 2 = 30, which lies in 14&ndash;18: (Q&#8322; &minus; 14) &divide; 4 = (30 &minus; 21) &divide; (33 &minus; 21), so Q&#8322; = 17.",
+        "a": "Order 30, then the interval 14&ndash;18."
+    },
+    {
+        "q": "Assessment &middot; The ascending cumulative frequencies are: less than 10 &rarr; 0, less than 15 &rarr; 3, less than 20 &rarr; 9, less than 25 &rarr; 16, less than 30 &rarr; 24, less than 35 &rarr; 33, less than 40 &rarr; 44, less than 45 &rarr; 50. The modal interval is &hellip;",
+        "opts": [
+            "20&ndash;",
+            "25&ndash;",
+            "30&ndash;",
+            "35&ndash;"
+        ],
+        "correct": 3,
+        "m": "The frequencies are 3, 6, 7, 8, 9, 11, 6, and the biggest is 11 (44 &minus; 33), so the modal interval is 35&ndash;40.",
+        "a": "Subtract each row from the one above it."
+    },
+    {
+        "q": "Model exam &middot; If x&#772; = 34 and &Sigma;(f &middot; X&#8344;) = 680, then &Sigma;f = &hellip;",
+        "opts": [
+            "10",
+            "20",
+            "23120",
+            "714"
+        ],
+        "correct": 1,
+        "m": "&Sigma;f = 680 &divide; 34 = 20.",
+        "a": "Divide the sum of the products by the mean."
     }
 ];;
 
